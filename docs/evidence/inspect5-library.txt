@@ -1,0 +1,1276 @@
+screen {{0, 0}, {1080, 810}} idiom=1
+
+=== WINDOW ContainerUI_RootUIInternalImpl.MainWindow {{200, 0}, {880, 810}} level=0 key=0
+VC ContainerUI_RootUIInternalImpl.RootViewController view={{0, 0}, {880, 810}}
+  VC ClientChrome_ChromeContainerKit.ClientChromeViewController view={{0, 0}, {880, 810}}
+    VC MainUI_TabBarUIImpl.PrimaryContentContainer view={{0, 0}, {880, 810}}
+      VC MainUI_TabBarUIImpl.InnerContainer view={{8, 28}, {864, 782}}
+        VC MainUI_TabBarUIImpl.MainUIContainer view={{0, 0}, {864, 782}}
+          VC NavigationUI_TabBarImpl.TabBarContainerImpl view={{0, 0}, {864, 782}}
+            VC SPNavigationController view={{0, 0}, {864, 782}}
+              VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 0}, {864, 782}}
+                VC Tome_PageLoaderViewImpl.SPTMusicClientPageLoaderView view={{0, 0}, {864, 782}}
+                  VC YourLibrary_YourLibraryXImpl.YourLibraryViewController view={{0, 0}, {864, 782}}
+    VC LimitedExperienceIndicator_MessageBarRuntime.MessageBarViewController view={{0, 810}, {880, 0}}
+    VC SPTBannerViewController view={{0, 0}, {880, 0}}
+    VC NowPlaying_BarPageImpl.CompactNowPlayingViewController view={{512, 718}, {368, 92}}
+      VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 0}, {368, 76}}
+        VC NowPlaying_BarImpl.NowPlayingBarContainerViewController view={{0, 0}, {368, 76}}
+          VC NowPlaying_BarImpl.NowPlayingBarViewController view={{8, 0}, {352, 76}}
+            VC NowPlaying_BarImpl.ContentViewControllerImplementation view={{0, 0}, {352, 76}}
+              VC NowPlaying_BarImpl.DurationViewController view={{8, 74}, {336, 2}}
+      VC NowPlaying_BarImpl.SecondaryBarViewController view={{0, 0}, {368, 0}}
+    VC NowPlaying_ViewPageImpl.NowPlayingAttachmentContainer view={{880, 0}, {0, 810}}
+    VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 782}, {352, 782}}
+      VC NowPlaying_ViewImpl.NowPlayingViewContainerViewController view={{0, 0}, {352, 782}}
+        VC NowPlaying_ViewImpl.StickyHeaderViewControllerImpl view={{0, 0}, {352, 66}}
+        VC NowPlaying_ScrollImpl.NPVScrollViewController view={{0, 0}, {352, 782}}
+          VC NowPlaying_ScrollImpl.NPVBackgroundViewController view={{0, 0}, {352, 782}}
+          VC NowPlaying_ScrollImpl.NPVTapToScrollViewController view={{8, 734}, {336, 48}}
+          VC NowPlaying_ViewImpl.NowPlayingScrollHeader view={{0, 0}, {352, 782}}
+            VC NowPlaying_ViewImpl.NowPlayingViewController view={{0, 0}, {352, 782}}
+              VC NowPlaying_ContentLayerPlatformImpl.ContentLayerViewController view={{0, 0}, {352, 782}}
+              VC UIViewController view={{0, 0}, {352, 782}}
+              VC NowPlaying_ModesImpl.HeaderElementsUnit view={{0, 0}, {352, 60}}
+              VC NowPlaying_ModesImpl.InformationElementsUnit view={{0, 0}, {346, 64}}
+              VC NowPlaying_ModesImpl.DurationElementUnit view={{0, 64}, {346, 40}}
+              VC NowPlaying_ModesImpl.PlaybackControlsElementsUnit view={{0, 104}, {346, 88}}
+              VC NowPlaying_ModesImpl.FooterElementsUnit view={{0, 192}, {346, 44}}
+ContainerUI_RootUIInternalImpl.MainWindow {{200, 0}, {880, 810}} hid=0 a=1.0 id=spotify-main-window lbl=
+  UITransitionView {{0, 0}, {880, 810}} hid=0 a=1.0 id= lbl=
+    UIDropShadowView {{0, 0}, {880, 810}} hid=0 a=1.0 id= lbl=
+      _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {880, 810}} hid=0 a=1.0 id=rootViewController container lbl=
+        _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {880, 810}} hid=0 a=1.0 id=App-Main-Content-View lbl=
+          _TtC19MainUI_TabBarUIImplP33_FD252D04A07ACEB7AD27A83269E8CFAF19TouchForwardingView {{0, 0}, {880, 810}} hid=0 a=1.0 id= lbl=
+            UIView {{8, 28}, {864, 782}} hid=0 a=1.0 id= lbl=
+              UIView {{0, 0}, {864, 782}} hid=0 a=1.0 id=barViewController container lbl=
+                UIView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                  UILayoutContainerView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                    UINavigationTransitionView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                      UIViewControllerWrapperView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                        _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                              YourLibrary_YourLibraryXImpl.YourLibraryView {{0, 0}, {864, 782}} hid=0 a=1.0 id= lbl=
+                                YourLibrary_CommonKit.YourLibraryContentView {{0, 98.5}, {864, 683.5}} hid=0 a=1.0 id= lbl=
+                                  YourLibrary_CommonKit.YourLibraryCollectionView {{0, 0}, {864, 683.5}} hid=0 a=1.0 id=YourLibraryContent.collectionView lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 40}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Liked Songs. Playlist. Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {77.5, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Liked Songs
+                                                          UILabel {{0, 0}, {77.5, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Liked Songs
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {106.5, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {106.5, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {106.5, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Mr1charles
+                                                              UILabel {{0, 0}, {106.5, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 120}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Dinero. Playlist. Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {43, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Dinero
+                                                          UILabel {{0, 0}, {43, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Dinero
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {106.5, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {106.5, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {106.5, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Mr1charles
+                                                              UILabel {{0, 0}, {106.5, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 200}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Diddyblud + Mr1charles. Playlist. Made for Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {149, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Diddyblud + Mr1charles
+                                                          UILabel {{0, 0}, {149, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Diddyblud + Mr1charles
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Made for Mr1charles
+                                                              UILabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Made for Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 280}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Joost Radio. Playlist. Made for Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {75, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Joost Radio
+                                                          UILabel {{0, 0}, {75, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Joost Radio
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Made for Mr1charles
+                                                              UILabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Made for Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 360}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=K-Pop Mix. Playlist. Made for Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {65, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=K-Pop Mix
+                                                          UILabel {{0, 0}, {65, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=K-Pop Mix
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Made for Mr1charles
+                                                              UILabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Made for Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 440}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Upbeat Mix. Playlist. Made for Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {73.5, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Upbeat Mix
+                                                          UILabel {{0, 0}, {73.5, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Upbeat Mix
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Made for Mr1charles
+                                                              UILabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Made for Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 520}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Daily Mix 3. Playlist. Made for Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {68, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Daily Mix 3
+                                                          UILabel {{0, 0}, {68, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Daily Mix 3
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Made for Mr1charles
+                                                              UILabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Made for Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 600}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Album.Row.Library lbl=NUTS FUNK (VERSIONS). Album. LUMIX
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {154.5, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=NUTS FUNK (VERSIONS)
+                                                          UILabel {{0, 0}, {154.5, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=NUTS FUNK (VERSIONS)
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {59, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {59, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {59, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=EP • LUMIX
+                                                              UILabel {{0, 0}, {59, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=EP • LUMIX
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibrarySwipeableCollectionViewCellContainer {{0, 680}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=0.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 80}} hid=0 a=1.0 id=Playlist.Row.Library lbl=Your All-Time Top Songs. Playlist. Made for Mr1charles
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{16, 8}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {832, 64}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {64, 64}} hid=0 a=1.0 id=Artwork.Row.Library lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{16, 16}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{76, 14}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {756, 36}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {151.5, 19.5}} hid=0 a=1.0 id=Encore.Label lbl=Your All-Time Top Songs
+                                                          UILabel {{0, 0}, {151.5, 19.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Your All-Time Top Songs
+                                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 19.5}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {158, 16.5}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Components.UI.LockedIcon lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.PinIcon lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.FolderIcon lbl=
+                                                            UIView {{0, 0}, {13, 13}} hid=1 a=1.0 id=Shared.Library.UI.MixedIcon lbl=
+                                                              SPTEncoreIconView {{2, 2}, {9, 9}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Components.UI.DownloadIcon lbl=
+                                                              UIImageView {{-0.5, -0.5}, {13, 13}} hid=0 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Shared.Library.UI.VideoIcon lbl=
+                                                            UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=Progress halted
+                                                                UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                            SPTEncoreLabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlist • Made for Mr1charles
+                                                              UILabel {{0, 0}, {158, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlist • Made for Mr1charles
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.ClearButton lbl=Remove
+                                                  UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=Components.UI.PinButton lbl=Pin
+                                                  UIImageView {{16, 16}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibraryCollectionReusableViewSupplementaryElementContainer {{0, 0}, {864, 40}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 40}} hid=0 a=1.0 id= lbl=
+                                        _TtGC13Element_UIKit11ElementViewV21YourLibrary_CommonKit34YourLibraryControlsRowElementPropsS2_OVS1_29YourLibraryControlsRowElement5Event_ {{0, 0}, {864, 40}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 40}} hid=0 a=1.0 id= lbl=
+                                            UIView {{16, 0}, {848, 40}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {848, 40}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 8}, {848, 24}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {848, 24}} hid=0 a=1.0 id= lbl=
+                                                    _TtC18YourLibrary_ECMKitP33_803CCC65B1182C4F637729BEDE2A674914ButtonWithView {{0, 0}, {76, 24}} hid=0 a=1.0 id=YourLibraryContent.sort lbl=Sorted by recents
+                                                      LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {76, 24}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{0, 4}, {76, 16.5}} hid=0 a=1.0 id= lbl=
+                                                          SPTEncoreIconView {{0, 0}, {24, 16}} hid=0 a=1.0 id=Components.UI.SortArrowsIcon lbl=
+                                                          SPTEncoreLabel {{32, 0}, {44, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Recents
+                                                            UILabel {{0, 0}, {44, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Recents
+                                                      UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                    UIView {{76, 12}, {724, 0}} hid=0 a=1.0 id= lbl=
+                                                    UIButton {{800, 1}, {48, 22}} hid=0 a=1.0 id=YourLibraryContent.gridToggle lbl=Show grid view
+                                                      UIImageView {{16, 3}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                    _UIScrollViewScrollIndicator {{854, 585.5}, {7, 3}} hid=0 a=0.0 id= lbl=Horizontal scroll bar, 1 page
+                                      UIView {{0, 0}, {7, 3}} hid=0 a=1.0 id= lbl=
+                                  QuickScroll_CommonImpl.QuickScrollView {{0, 0}, {864, 683.5}} hid=0 a=1.0 id= lbl=
+                                UIStackView {{0, 0}, {864, 98.5}} hid=0 a=1.0 id= lbl=
+                                  YourLibrary_YourLibraryXImpl.YourLibraryHeaderView {{0, 0}, {864, 98.5}} hid=0 a=1.0 id= lbl=
+                                    UIView {{0, 0}, {864, 48}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 48}} hid=0 a=1.0 id= lbl=
+                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{8, 0}, {852, 48}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {852, 48}} hid=0 a=1.0 id= lbl=
+                                            _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Components.UI.SideDrawerButton lbl=Your profile and settings
+                                              LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                    _TtGC13Element_UIKit15LazyElementViewV46ListeningActivity_ListeningActivityProviderAPI32ActiveUsersIndicatorElementProps_ {{2, 2}, {44, 44}} hid=0 a=1.0 id= lbl=
+                                                      _TtGC13Element_UIKit11ElementViewV46ListeningActivity_ListeningActivityProviderAPI32ActiveUsersIndicatorElementPropsP_P__ {{0, 0}, {44, 44}} hid=1 a=1.0 id= lbl=
+                                                        _TtC29ListeningActivity_ElementsKitP33_6F4D895FC9141980FBBBDF708E84F56F18PulseContainerView {{0, 0}, {44, 44}} hid=1 a=1.0 id= lbl=
+                                                          ListeningActivity_PulseKit.ListeningActivityPulseView {{6, 6}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                    _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{8, 8}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                      UIImageView {{16, 16}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                        _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {32, 32}} hid=1 a=1.0 id= lbl=
+                                                          _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                        _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                          _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                            _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {32, 32}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                              UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                                UIImageView {{8, 8}, {16, 16}} hid=0 a=1.0 id= lbl=
+                                                            SPTEncoreLabel {{0, 0}, {32, 32}} hid=0 a=1.0 id=Encore.Label lbl=M
+                                                              UILabel {{0, 0}, {32, 32}} hid=0 a=1.0 id=Encore.Label-internal lbl=M
+                                                            UIImageView {{0, 0}, {32, 32}} hid=1 a=1.0 id= lbl=
+                                                      UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {0, 0}} hid=0 a=1.0 id=Components.UI.NotificationBadge lbl=
+                                                    UIView {{34, 8}, {6, 6}} hid=1 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {10, 0}} hid=1 a=1.0 id= lbl=
+                                              UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                            SPTEncoreLabel {{48, 11}, {119, 26.5}} hid=0 a=1.0 id=YourLibraryHeader.title lbl=Your Library
+                                              UILabel {{0, 0}, {119, 26.5}} hid=0 a=1.0 id=YourLibraryHeader.title-internal lbl=Your Library
+                                            UIView {{167, 24}, {589, 0}} hid=0 a=1.0 id= lbl=
+                                            _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=1 a=1.0 id=YourLibraryHeader.recents lbl=Recents
+                                              UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                            _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {40, 40}} hid=1 a=1.0 id=YourLibraryHeader.downloadCenter lbl=Download center
+                                              UIImageView {{8, 8}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                              YourLibrary_ECMKit.LibraryHeaderDownloadBadgeView {{24, 6}, {10, 10}} hid=1 a=1.0 id=YourLibraryHeader.downloadStatusBadge lbl=
+                                            _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{756, 0}, {48, 48}} hid=0 a=1.0 id=YourLibraryHeader.search lbl=Search
+                                              UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                            _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{804, 0}, {48, 48}} hid=0 a=1.0 id=YourLibraryHeader.plus lbl=Create playlist
+                                              UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                    YourLibrary_CommonKit.YourLibraryHeaderContentFiltersView {{0, 48}, {864, 50.5}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {864, 50.5}} hid=0 a=1.0 id= lbl=
+                                        _TtC21YourLibrary_CommonKitP33_9661C30B9DBFFF59BDD92615E0216E6D23SafeAreaFilterChipsView {{0, 0}, {864, 50.5}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {864, 50.5}} hid=0 a=1.0 id=Components.UI.FilterChips lbl=
+                                            _TtCE28EncoreConsumerMobile_BaseKitO19LegacyUI_ECMCoreKit5Views14CollectionView {{0, 8}, {864, 30.5}} hid=0 a=1.0 id= lbl=
+                                              UICollectionView {{0, 0}, {864, 30.5}} hid=0 a=1.0 id=Layout.CollectionView lbl=Content filter
+                                                _TtGC28EncoreConsumerMobile_BaseKit36CollectionViewCellComponentContainerVOES_O19LegacyUI_ECMCoreKit10Components10FilterChip5ModelOs5NeverCS_14FilterChipView_ {{16, 0}, {76.5, 30.5}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {76.5, 30.5}} hid=0 a=0.0 id= lbl=
+                                                  UIView {{0, 0}, {76.5, 30.5}} hid=0 a=1.0 id= lbl=
+                                                    EncoreConsumerMobile_BaseKit.FilterChipView {{0, 0}, {76.5, 30.5}} hid=0 a=1.0 id=playlists lbl=Playlists
+                                                      UIView {{0, 0}, {76.5, 30.5}} hid=0 a=1.0 id= lbl=
+                                                        _TtC28EncoreConsumerMobile_BaseKitP33_8E9E01DF86EDDDEBB20D3A8657ECA1FC28FilterChipGradientBorderView {{0, 0}, {76.5, 30.5}} hid=1 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{16, 7}, {44.5, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Playlists
+                                                          UILabel {{0, 0}, {44.5, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Playlists
+                                                _TtGC28EncoreConsumerMobile_BaseKit36CollectionViewCellComponentContainerVOES_O19LegacyUI_ECMCoreKit10Components10FilterChip5ModelOs5NeverCS_14FilterChipView_ {{100.5, 0}, {74, 30.5}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {74, 30.5}} hid=0 a=0.0 id= lbl=
+                                                  UIView {{0, 0}, {74, 30.5}} hid=0 a=1.0 id= lbl=
+                                                    EncoreConsumerMobile_BaseKit.FilterChipView {{0, 0}, {74, 30.5}} hid=0 a=1.0 id=albums lbl=Albums
+                                                      UIView {{0, 0}, {74, 30.5}} hid=0 a=1.0 id= lbl=
+                                                        _TtC28EncoreConsumerMobile_BaseKitP33_8E9E01DF86EDDDEBB20D3A8657ECA1FC28FilterChipGradientBorderView {{0, 0}, {74, 30.5}} hid=1 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{16, 7}, {42, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Albums
+                                                          UILabel {{0, 0}, {42, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Albums
+                                                _TtGC28EncoreConsumerMobile_BaseKit36CollectionViewCellComponentContainerVOES_O19LegacyUI_ECMCoreKit10Components10FilterChip5ModelOs5NeverCS_14FilterChipView_ {{182.5, 0}, {68, 30.5}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {68, 30.5}} hid=0 a=0.0 id= lbl=
+                                                  UIView {{0, 0}, {68, 30.5}} hid=0 a=1.0 id= lbl=
+                                                    EncoreConsumerMobile_BaseKit.FilterChipView {{0, 0}, {68, 30.5}} hid=0 a=1.0 id=artists lbl=Artists
+                                                      UIView {{0, 0}, {68, 30.5}} hid=0 a=1.0 id= lbl=
+                                                        _TtC28EncoreConsumerMobile_BaseKitP33_8E9E01DF86EDDDEBB20D3A8657ECA1FC28FilterChipGradientBorderView {{0, 0}, {68, 30.5}} hid=1 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{16, 7}, {36, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Artists
+                                                          UILabel {{0, 0}, {36, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Artists
+                    UIView {{0, 0}, {864, 0}} hid=1 a=0.0 id= lbl=
+                      UIVisualEffectView {{0, 0}, {864, 0}} hid=0 a=1.0 id= lbl=
+                        _UIVisualEffectBackdropView {{0, 0}, {864, 0}} hid=0 a=1.0 id= lbl=
+                        _UIVisualEffectSubview {{0, 0}, {864, 0}} hid=0 a=1.0 id= lbl=
+                    UIToolbar {{0, 782}, {864, 50}} hid=1 a=1.0 id=Toolbar lbl=Toolbar
+                      _UIBarBackground {{0, 0}, {864, 142}} hid=0 a=1.0 id= lbl=
+                        UIVisualEffectView {{0, 0}, {864, 142}} hid=0 a=1.0 id= lbl=
+                          _UIVisualEffectBackdropView {{0, 0}, {864, 142}} hid=0 a=1.0 id= lbl=
+                        _UIBarBackgroundShadowView {{0, -0.5}, {864, 0.5}} hid=0 a=1.0 id= lbl=
+                          _UIBarBackgroundShadowContentImageView {{0, 0}, {864, 0.5}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {864, 782}} hid=0 a=1.0 id=TabBarContainer.overlayView lbl=
+                  NavigationUI_TabBarImpl.TabBarGradientView {{0, 642}, {864, 140}} hid=1 a=1.0 id=TabBarContainer.TabBarGradientView lbl=
+                  _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{8, 690}, {496, 76}} hid=1 a=1.0 id=TabBarContainer.stackView lbl=
+                    NavigationUI_TabBarImpl.TabBarView {{0, 0}, {496, 76}} hid=1 a=1.0 id=elements-tabs-view-identifier lbl=
+                      NavigationUI_TabBarImpl.TabBarRegularView {{0, 0}, {496, 76}} hid=0 a=1.0 id= lbl=
+                        UIImageView {{-22, -22}, {540, 120}} hid=0 a=1.0 id= lbl=
+                        UIVisualEffectView {{0, 0}, {496, 76}} hid=0 a=1.0 id= lbl=
+                          _UIVisualEffectBackdropView {{0, 0}, {496, 76}} hid=0 a=1.0 id= lbl=
+                        UIStackView {{0, 0}, {496, 76}} hid=0 a=1.0 id=tabs-container-view-identifier lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{0, 0}, {99, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {99, 76}} hid=0 a=1.0 id= lbl=Home
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {99, 76}} hid=0 a=1.0 id=TabBar.Item.Home lbl=Home
+                                UIStackView {{36, 17}, {27.5, 42}} hid=0 a=1.0 id= lbl=
+                                  SPTEncoreIconView {{1.5, 0}, {24, 24}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                  SPTEncoreLabel {{0, 28}, {27.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Home
+                                    UILabel {{0, 0}, {27.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Home
+                                UIView {{54.5, 18}, {6, 6}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{99, 0}, {99.5, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {99.5, 76}} hid=0 a=1.0 id= lbl=Search
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {99.5, 76}} hid=0 a=1.0 id=TabBar.Item.Search lbl=Search
+                                UIStackView {{34, 17}, {31.5, 42}} hid=0 a=1.0 id= lbl=
+                                  SPTEncoreIconView {{4, 0}, {24, 24}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                  SPTEncoreLabel {{0, 28}, {31.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Search
+                                    UILabel {{0, 0}, {31.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Search
+                                UIView {{55, 18}, {6, 6}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{198.5, 0}, {99, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {99, 76}} hid=0 a=1.0 id= lbl=Your Library
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {99, 76}} hid=0 a=1.0 id=TabBar.Item.Your Library lbl=Your Library
+                                UIStackView {{22.5, 17}, {54.5, 42}} hid=0 a=1.0 id= lbl=
+                                  SPTEncoreIconView {{15, 0}, {24, 24}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                  SPTEncoreLabel {{0, 28}, {54.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Your Library
+                                    UILabel {{0, 0}, {54.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Your Library
+                                UIView {{54.5, 18}, {6, 6}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{297.5, 0}, {99.5, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {99.5, 76}} hid=0 a=1.0 id= lbl=Premium
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {99.5, 76}} hid=0 a=1.0 id=TabBar.Item.Premium lbl=Premium
+                                UIStackView {{29, 17}, {41, 42}} hid=0 a=1.0 id= lbl=
+                                  SPTEncoreIconView {{8.5, 0}, {24, 24}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                  SPTEncoreLabel {{0, 28}, {41, 14}} hid=0 a=1.0 id=Encore.Label lbl=Premium
+                                    UILabel {{0, 0}, {41, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Premium
+                                UIView {{54.5, 18}, {6, 6}} hid=0 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{397, 0}, {99, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {99, 76}} hid=0 a=1.0 id= lbl=Create
+                              CreateMenu_TabBarItemImpl.CreateMenuTabBarItemView {{0, 0}, {99, 76}} hid=0 a=1.0 id=TabBar.Item.Create lbl=Create
+                                UIView {{29.5, 18}, {40, 40}} hid=0 a=0.0 id= lbl=
+                                UIStackView {{34, 17}, {31, 42}} hid=0 a=1.0 id= lbl=
+                                  SPTEncoreIconView {{3.5, 0}, {24, 24}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                  SPTEncoreLabel {{0, 28}, {31, 14}} hid=0 a=1.0 id=Encore.Label lbl=Create
+                                    UILabel {{0, 0}, {31, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Create
+          LimitedExperienceIndicator_MessageBarRuntime.LimitedExperienceIndicatorBar {{0, 810}, {880, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar lbl=
+            UIView {{8, 4}, {864, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar.BackgroundContainer lbl=
+              SPTEncoreLabel {{8, -4}, {848, 0}} hid=0 a=0.0 id=LimitedExperienceIndicatorBar.Label lbl=
+                UILabel {{0, 0}, {848, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar.Label-internal lbl=
+              SPTEncoreLabel {{8, -4}, {848, 0}} hid=0 a=0.0 id=LimitedExperienceIndicatorBar.HighlightedLabel lbl=
+                UILabel {{0, 0}, {848, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar.HighlightedLabel-internal lbl=
+          UIView {{0, 0}, {880, 0}} hid=0 a=1.0 id=SPTBannerViewController lbl=
+          _TtC22NowPlaying_BarPageImplP33_CCC0D2EEA6D4725EECD8965E8C38C86D20TouchPassthroughView {{512, 718}, {368, 92}} hid=0 a=1.0 id= lbl=
+            _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7921SecondaryBarStackView {{0, 0}, {368, 0}} hid=0 a=1.0 id=now-playing-bar-secondary-bar lbl=
+              NowPlaying_BarImpl.BarCardPresentationSurface {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                UIView {{-48, 0}, {48, 32}} hid=1 a=1.0 id= lbl=
+                  _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7924SecondaryBarExpandButton {{11.199999999999999, 7.1999999999999993}, {25.599999999999998, 25.599999999999998}} hid=0 a=0.0 id= lbl=Expand
+                    _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {32, 32}} hid=0 a=1.0 id=Encore.Button.Tertiary lbl=
+                      UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                        _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{8, 8}, {16, 16}} hid=0 a=1.0 id=Encore.StackView lbl=
+                          _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {16, 16}} hid=0 a=1.0 id=Encore.StackView lbl=
+                            SPTEncoreIconView {{0, 0}, {16, 16}} hid=0 a=1.0 id=Encore.IconView lbl=
+                _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7922SecondaryBarFilletView {{-52, 0}, {4, 4}} hid=1 a=1.0 id= lbl=
+                UIView {{0, 0}, {0, 0}} hid=0 a=0.0 id= lbl=
+                _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7923NowPlayingBarShadowView {{0, 0}, {0, 56}} hid=0 a=0.0 id= lbl=
+            _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {368, 76}} hid=0 a=1.0 id= lbl=
+              UIView {{0, 0}, {368, 76}} hid=0 a=1.0 id= lbl=
+                UIView {{8, 0}, {352, 76}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {352, 8}} hid=0 a=1.0 id= lbl=
+                    NowPlaying_BarImpl.NowPlayingBarTopStack {{0, 0}, {352, 8}} hid=0 a=1.0 id= lbl=
+                      UIStackView {{0, 8}, {352, 0}} hid=0 a=1.0 id= lbl=
+                        UIStackView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+                        UIView {{0, 0}, {352, 0}} hid=1 a=0.0 id= lbl=
+                  UIView {{0, 0}, {352, 76}} hid=0 a=1.0 id= lbl=
+                  UIView {{-4, -4}, {360, 84}} hid=0 a=0.0 id= lbl=
+                  NowPlaying_BarImpl.BarCardPresentationSurface {{0, 0}, {352, 76}} hid=0 a=1.0 id=SPTNowPlayingBar lbl=
+                    UIView {{0, 0}, {352, 76}} hid=0 a=1.0 id=now-playing-bar-content lbl=
+                      UIView {{0, 0}, {352, 76}} hid=0 a=1.0 id= lbl=
+                      UIView {{8, 8}, {60, 60}} hid=0 a=1.0 id= lbl=
+                        UIView {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI21ImageDataElementInputP_P__ {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                            _TtC22NowPlaying_ElementsKitP33_1D6A1393FEB35D7207F503DA17E7748E14ImageViewProxy {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                              _TtCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView {{0, 0}, {60, 60}} hid=0 a=1.0 id=Encore.ImageView lbl=
+                                UIImageView {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                                _TtCCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView15PlaceholderView {{0, 0}, {60, 60}} hid=0 a=0.0 id= lbl=
+                                  SPTEncoreIconView {{15, 15}, {30, 30}} hid=0 a=1.0 id=Encore.IconView lbl=
+                      UIStackView {{68, 16}, {276, 44}} hid=0 a=1.0 id= lbl=
+                        _TtC18NowPlaying_BarImplP33_2E508C758FF86D5E28387E0C8CBB9C6B20InformationContainer {{0, 0}, {140, 44}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {140, 44}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {140, 44}} hid=0 a=1.0 id= lbl=
+                              NowPlaying_BarImpl.InformationCollectionView {{0, 0}, {140, 44}} hid=0 a=1.0 id= lbl=
+                                NowPlaying_BarImpl.InformationCellV2 {{0, 0}, {140, 44}} hid=1 a=1.0 id=now-playing-bar-page lbl=Buga (Lo Lo Lo), Kizz Daniel, Tekno
+                                  UIView {{0, 0}, {140, 44}} hid=0 a=1.0 id= lbl=
+                                    _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI24BarTrackInfoElementPropsP_P__ {{8, 5.5}, {132, 33}} hid=0 a=1.0 id= lbl=Buga (Lo Lo Lo), Kizz Daniel, Tekno
+                                      UIStackView {{0, 0}, {132, 33}} hid=0 a=1.0 id=Components.UI.PageInformationUnitNowPlayingBar lbl=Buga (Lo Lo Lo), Kizz Daniel, Tekno
+                                        _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {132, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Buga (Lo Lo Lo)
+                                          UILabel {{0, 0}, {81.5, 16.5}} hid=0 a=1.0 id= lbl=Buga (Lo Lo Lo)
+                                        _TtGC13Element_UIKit11ElementViewO22NowPlaying_ElementsAPI38BarPromotionalContentLabelElementPropsP_P__ {{0, 16.5}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewO22NowPlaying_ElementsAPI38BarPromotionalContentLabelElementPropsP_P__ {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                              UIStackView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                                UIStackView {{0, 0}, {0, 16.5}} hid=1 a=1.0 id= lbl=
+                                                  NowPlaying_ECMKit.JamListeningAlongLiveBadgeView {{0, -2}, {41.5, 16}} hid=1 a=1.0 id=Components.UI.JamListeningAlongLiveBadge lbl=Live audio event is live
+                                                    UIStackView {{4, 1}, {33.5, 14}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 2}, {10, 10}} hid=0 a=1.0 id=Components.UI.PlayIndicator lbl=
+                                                        _TtGCE28EncoreConsumerMobile_BaseKitO19LegacyUI_ECMCoreKit5Views21StatefulAnimationView_OOS_13PlayIndicator5State_ {{0, 0}, {10, 10}} hid=0 a=1.0 id= lbl=
+                                                          Lottie.LottieAnimationView {{0, 0}, {10, 10}} hid=0 a=1.0 id= lbl=
+                                                      SPTEncoreLabel {{14, 0}, {19.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Live
+                                                        UILabel {{0, 0}, {19.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Live
+                                                  UIView {{0, 0}, {28, 12}} hid=1 a=1.0 id= lbl=
+                                                    UIView {{0, 0}, {28, 12}} hid=0 a=1.0 id= lbl=Live audio event is live
+                                                      UIView {{0, 0}, {28, 10}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{0, 2}, {28, 8}} hid=0 a=1.0 id= lbl=
+                                                          SPTEncoreLabel {{4, 0}, {20, 8}} hid=0 a=1.0 id=Encore.Label lbl=LIVE
+                                                            UILabel {{0, 0}, {20, 8}} hid=0 a=1.0 id=Encore.Label-internal lbl=LIVE
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  NowPlaying_ECMKit.SpeedBadgeIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    UIImageView {{0, 0}, {12, 12}} hid=0 a=1.0 id=now-playing-speed-badge-icon lbl=
+                                                _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {132, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Kizz Daniel, Tekno
+                                                  UILabel {{0, 0}, {97, 16.5}} hid=0 a=1.0 id= lbl=Kizz Daniel, Tekno
+                                            UIView {{0, 0}, {132, 16.5}} hid=0 a=0.0 id= lbl=
+                                              UIStackView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                                SPTEncoreIconView {{0, 2.5}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{16, 0}, {116, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Includes promotional content
+                                                  UILabel {{0, 0}, {160, 16.5}} hid=0 a=1.0 id= lbl=Includes promotional content
+                                NowPlaying_BarImpl.InformationCellV2 {{140, 0}, {140, 44}} hid=0 a=1.0 id=now-playing-bar-page lbl=Butcher Vanity - 60's Version, Matt Dusk
+                                  UIView {{0, 0}, {140, 44}} hid=0 a=1.0 id= lbl=
+                                    _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI24BarTrackInfoElementPropsP_P__ {{8, 5.5}, {132, 33}} hid=0 a=1.0 id= lbl=Butcher Vanity - 60's Version, Matt Dusk
+                                      UIStackView {{0, 0}, {132, 33}} hid=0 a=1.0 id=Components.UI.PageInformationUnitNowPlayingBar lbl=Butcher Vanity - 60's Version, Matt Dusk
+                                        _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {132, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Butcher Vanity - 60's Version
+                                          UILabel {{0, 0}, {154, 16.5}} hid=0 a=1.0 id= lbl=Butcher Vanity - 60's Version
+                                        _TtGC13Element_UIKit11ElementViewO22NowPlaying_ElementsAPI38BarPromotionalContentLabelElementPropsP_P__ {{0, 16.5}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewO22NowPlaying_ElementsAPI38BarPromotionalContentLabelElementPropsP_P__ {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                              UIStackView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                                UIStackView {{0, 0}, {0, 16.5}} hid=1 a=1.0 id= lbl=
+                                                  NowPlaying_ECMKit.JamListeningAlongLiveBadgeView {{0, -2}, {41.5, 16}} hid=1 a=1.0 id=Components.UI.JamListeningAlongLiveBadge lbl=Live audio event is live
+                                                    UIStackView {{4, 1}, {33.5, 14}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 2}, {10, 10}} hid=0 a=1.0 id=Components.UI.PlayIndicator lbl=
+                                                        _TtGCE28EncoreConsumerMobile_BaseKitO19LegacyUI_ECMCoreKit5Views21StatefulAnimationView_OOS_13PlayIndicator5State_ {{0, 0}, {10, 10}} hid=0 a=1.0 id= lbl=
+                                                          Lottie.LottieAnimationView {{0, 0}, {10, 10}} hid=0 a=1.0 id= lbl=
+                                                      SPTEncoreLabel {{14, 0}, {19.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Live
+                                                        UILabel {{0, 0}, {19.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Live
+                                                  UIView {{0, 0}, {28, 12}} hid=1 a=1.0 id= lbl=
+                                                    UIView {{0, 0}, {28, 12}} hid=0 a=1.0 id= lbl=Live audio event is live
+                                                      UIView {{0, 0}, {28, 10}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{0, 2}, {28, 8}} hid=0 a=1.0 id= lbl=
+                                                          SPTEncoreLabel {{4, 0}, {20, 8}} hid=0 a=1.0 id=Encore.Label lbl=LIVE
+                                                            UILabel {{0, 0}, {20, 8}} hid=0 a=1.0 id=Encore.Label-internal lbl=LIVE
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{0, 0}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                  NowPlaying_ECMKit.SpeedBadgeIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                    UIImageView {{0, 0}, {12, 12}} hid=0 a=1.0 id=now-playing-speed-badge-icon lbl=
+                                                _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {132, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Matt Dusk
+                                                  UILabel {{0, 0}, {55.5, 16.5}} hid=0 a=1.0 id= lbl=Matt Dusk
+                                            UIView {{0, 0}, {132, 16.5}} hid=0 a=0.0 id= lbl=
+                                              UIStackView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                                SPTEncoreIconView {{0, 2.5}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{16, 0}, {116, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Includes promotional content
+                                                  UILabel {{0, 0}, {160, 16.5}} hid=0 a=1.0 id= lbl=Includes promotional content
+                                _UIScrollViewScrollIndicator {{274, 3}, {3, 38}} hid=0 a=0.0 id= lbl=Vertical scroll bar, 3 pages
+                                  UIView {{0, 0}, {3, 38}} hid=0 a=1.0 id= lbl=
+                          UIView {{4, 22}, {136, 22}} hid=0 a=1.0 id=now-plaging-bar-connect-content lbl=
+                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {136, 22}} hid=1 a=1.0 id=Components.UI.ContentInformationUnitNowPlayingBar lbl=
+                              UIView {{0, 10}, {136, 2}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {38, 12}} hid=1 a=1.0 id= lbl=
+                                  UIView {{10, 0}, {28, 12}} hid=0 a=1.0 id= lbl=Live audio event is live
+                                    UIView {{0, 0}, {28, 10}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 2}, {28, 8}} hid=0 a=1.0 id= lbl=
+                                        SPTEncoreLabel {{4, 0}, {20, 8}} hid=0 a=1.0 id=Encore.Label lbl=LIVE
+                                          UILabel {{0, 0}, {20, 8}} hid=0 a=1.0 id=Encore.Label-internal lbl=LIVE
+                                UIView {{0, 0}, {136, 2}} hid=0 a=1.0 id= lbl=
+                                  UIView {{0, 0}, {136, 2}} hid=0 a=1.0 id= lbl=
+                                    _TtGC13Element_UIKit11ElementViewO22NowPlaying_ElementsAPI32ConnectPromotionalLabelAlignmentP_P__ {{4, 0}, {132, 0}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {132, 0}} hid=0 a=1.0 id= lbl=
+                                        _TtGC13Element_UIKit11ElementViewO22NowPlaying_ElementsAPI38BarPromotionalContentLabelElementPropsP_P__ {{-4, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                            Connect_EntryPointsImpl.ConnectStateView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                                UIStackView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{-16, 0}, {16, 0}} hid=1 a=1.0 id= lbl=
+                                                    UIImageView {{4, -6}, {12, 12}} hid=0 a=1.0 id= lbl=
+                                                  _TtCO19LegacyUI_ECMCoreKit5Views12MarqueeLabel {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.MarqueeLabelFadeMaskView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                                      SPTEncoreLabel {{4, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                                        UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                                        UIView {{0, -8}, {132, 16.5}} hid=0 a=0.0 id= lbl=
+                                          UIStackView {{0, 0}, {132, 16.5}} hid=0 a=1.0 id= lbl=
+                                            SPTEncoreIconView {{0, 2}, {12, 12}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                            _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{16, 0}, {116, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Includes promotional content
+                                              UILabel {{0, 0}, {160, 16.5}} hid=0 a=1.0 id= lbl=Includes promotional content
+                        UIStackView {{144, 0}, {132, 44}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {0, 44}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {0, 44}} hid=1 a=1.0 id= lbl=
+                            UIView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                              Connect_EntryPointsImpl.ConnectStateView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                                  UIStackView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                                    UIView {{-16, 0}, {16, 44}} hid=1 a=1.0 id= lbl=
+                                      UIImageView {{4, 16}, {12, 12}} hid=0 a=1.0 id= lbl=
+                                    _TtCO19LegacyUI_ECMCoreKit5Views12MarqueeLabel {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                                      LegacyUI_ECMCoreKit.MarqueeLabelFadeMaskView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                                        SPTEncoreLabel {{0, 22}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                          UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Connect to a device
+                            Connect_EntryPointsImpl.ConnectButtonView {{0, 0}, {44, 44}} hid=0 a=1.0 id=Components.ConnectButtonOutputSwitcher lbl=Connect to a device
+                              UIView {{0, 0}, {44, 44}} hid=0 a=0.0 id= lbl=
+                              UIButton {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Connect to a device
+                                UIImageView {{10, 10}, {24, 24}} hid=0 a=1.0 id= lbl=
+                              UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{88, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                              UIView {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                                EncoreConsumerMobile_BaseKit.PlayButtonView {{0, 0}, {44, 44}} hid=0 a=1.0 id=SPTNowPlayingPlayButton lbl=Play
+                                  EncoreConsumerMobile_BaseKit.MixedPlayButtonDecorationView {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                                    EncoreConsumerMobile_BaseKit.HoleView {{-6, -6}, {56.5, 56.5}} hid=1 a=1.0 id= lbl=
+                                    EncoreConsumerMobile_BaseKit.GlowRingView {{-14.5, -14.5}, {73.5, 73.5}} hid=1 a=1.0 id= lbl=
+                                      UIImageView {{0, 0}, {73.5, 73.5}} hid=0 a=1.0 id= lbl=
+                                    EncoreConsumerMobile_BaseKit.GreenRingView {{-14.5, -14.5}, {73.5, 73.5}} hid=1 a=1.0 id= lbl=
+                                  _TtC28EncoreConsumerMobile_BaseKitP33_BBC54DE3D84AB371D20602D20A59917015CondensedButton {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Play
+                                    EncoreConsumerMobile_BaseKit.BrushedMetalView {{0, 0}, {44, 44}} hid=1 a=1.0 id= lbl=
+                                    UIImageView {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                                    _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{10, 10}, {24, 24}} hid=1 a=1.0 id= lbl=Progress halted
+                                      UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                    UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                  UIView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                    UIImageView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{44, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Added to playlist
+                            UIButton {{0, 0}, {44, 44}} hid=0 a=1.0 id=Components.UI.AddToButton lbl=Added to playlist
+                              _TtGC16Encore_MotionKit25StateMicroInteractionViewO28EncoreConsumerMobile_BaseKit16AddToButtonState_ {{-6, -6}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                Lottie.LottieAnimationView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                              UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                      UIView {{8, 74}, {336, 2}} hid=0 a=1.0 id=now-playing-bar-duration lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {336, 2}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {336, 2}} hid=0 a=1.0 id=Components.UI.ProgressBarUnitNowPlaying lbl=
+                            _TtCO17NowPlaying_ECMKit11ProgressBar6Slider {{-2, 0}, {340, 2}} hid=0 a=1.0 id=SPTNowPlayingSliderV2 lbl=Track position
+                              _UISlideriOSVisualElement {{0, 0}, {340, 2}} hid=0 a=1.0 id= lbl=
+                                UIView {{90.088659171385871, 0}, {246.91134082861413, 2}} hid=0 a=1.0 id= lbl=
+                                  UIImageView {{-87.088659171385871, 0}, {334, 2}} hid=0 a=1.0 id= lbl=
+                                UIView {{3, 0}, {87.088659171385871, 2}} hid=0 a=1.0 id= lbl=
+                                  UIImageView {{0, 0}, {334, 2}} hid=0 a=1.0 id= lbl=
+                                UISliderImageView {{90.088659171385871, 1}, {0, 0}} hid=0 a=1.0 id= lbl=
+                              NowPlaying_ECMKit.SliderBufferingAnimationView {{90.088659171385871, 0}, {249.91134082861413, 2}} hid=1 a=1.0 id= lbl=
+                                UIView {{0, 0}, {0, 2}} hid=0 a=1.0 id= lbl=
+          UIView {{880, 0}, {0, 810}} hid=0 a=1.0 id= lbl=
+          NowPlaying_ViewPageImpl.ClippingView {{520, 28}, {352, 766}} hid=1 a=1.0 id= lbl=
+            _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 782}, {352, 782}} hid=0 a=1.0 id= lbl=
+              UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id=SPTNowPlayingViewContainerViewController lbl=
+                _TtGC13Element_UIKit11ElementViewVV19NowPlaying_ViewImpl26NowPlayingContainerElement5PropsS3_Os5Never_ {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                    UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                      UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                        UICollectionView {{0, 0}, {352, 782}} hid=0 a=1.0 id=scrolling_npv_collection_view_accessibility_identifier lbl=
+                          Element_List.SupplementaryItemView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierVS1_P10$110674b3c19SimpleUIViewElement_ {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                              _TtGC13Element_UIKit11ElementViewT_T_Os5Never_ {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                  UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                    UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id=SPTNowPlayingView lbl=
+                                      UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                        NowPlaying_ContentLayerPlatformImpl.AccessibleCollectionView {{0, 0}, {352, 782}} hid=0 a=1.0 id=nowplaying-contentlayer-collectionview lbl=
+                                          AdsNowPlaying_EmbeddedNPVImpl.EmbeddedNPVCell {{1760000, 0}, {352, 782}} hid=0 a=1.0 id=nowplaying-contentlayer-cell-5000 lbl=
+                                            UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                              UIView {{3, 76}, {346, 415.5}} hid=0 a=1.0 id= lbl=
+                                                AdsNowPlaying_EmbeddedNPVImpl.EmbeddedNPVAlbumArt {{24, 59}, {298, 298}} hid=0 a=0.0 id= lbl=
+                                                  CreativeWorkCommons_CoverArtTiltKit.CoverArtTiltView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Components.UI.CoverArtNowPlayingView lbl=Inspect cover art
+                                                    NowPlaying_ECMKit.MaskView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Components.UI.CoverArtNowPlayingView lbl=
+                                                      _TtCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Encore.ImageView lbl=
+                                                        UIImageView {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                        _TtCCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView15PlaceholderView {{0, 0}, {298, 298}} hid=0 a=0.0 id= lbl=
+                                                          SPTEncoreIconView {{117, 117}, {64, 64}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                UIView {{24, 0}, {298, 391.5}} hid=0 a=1.0 id= lbl=
+                                                  _TtGC13Element_UIKit11ElementViewP22AdsPlatform_AdsBaseAPI16SPTAdsBaseEntity_P_P__ {{0, 19}, {298, 354}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.InteractableLayoutBackingButton {{0, 0}, {298, 354}} hid=0 a=1.0 id=Components.UI.Ads.AdMediaCard lbl=
+                                                      UIImageView {{149, 177}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {298, 354}} hid=0 a=1.0 id= lbl=
+                                                      LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {298, 342}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{0, 0}, {298, 342}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                            _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                              UIImageView {{149, 149}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                              _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                                _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                                UIView {{0, 0}, {298, 298}} hid=1 a=1.0 id= lbl=
+                                                              UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                            UIView {{254, 12}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                              _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button7Primary {{0, 0}, {32, 32}} hid=0 a=1.0 id=AdsContextMenuButton lbl=More options
+                                                                UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                            UIView {{12, 19}, {78.5, 18}} hid=0 a=1.0 id=Components.UI.AdTag lbl=Advertisement
+                                                              SPTEncoreLabel {{4, 2}, {70.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Advertisement
+                                                                UILabel {{0, 0}, {70.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Advertisement
+                                                          _TtGC19LegacyUI_ECMCoreKitP10$11066aeac34ConfigurableTypedViewContainerViewGCS_35ConfigurableContentSizeCategoryViewCSo11UIStackView__ {{0, 310}, {298, 32}} hid=0 a=1.0 id= lbl=
+                                                            UIStackView {{0, 0}, {298, 32}} hid=0 a=1.0 id= lbl=
+                                                              UIStackView {{12, 7.5}, {165.5, 16.5}} hid=0 a=1.0 id= lbl=
+                                                                SPTEncoreLabel {{0, 0}, {29, 16.5}} hid=0 a=1.0 id=AdMediaCardUI.Label lbl=aron!
+                                                                SPTEncoreLabel {{0, 16.5}, {0, 0}} hid=1 a=1.0 id=AdMediaCardUI.Subtitle lbl=
+                                                              _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button7Primary {{193.5, 0}, {92.5, 32}} hid=0 a=1.0 id=Components.UI.Ads.AdMediaCard.CallToAction lbl=Listen now
+                                                                UIView {{0, 0}, {92.5, 32}} hid=0 a=1.0 id= lbl=
+                                                      UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                          AdsNowPlaying_EmbeddedNPVImpl.EmbeddedNPVCell {{1760000, 0}, {352, 782}} hid=1 a=0.0 id=nowplaying-contentlayer-cell-5000 lbl=
+                                            UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                              UIView {{3, 76}, {346, 415.5}} hid=0 a=1.0 id= lbl=
+                                                AdsNowPlaying_EmbeddedNPVImpl.EmbeddedNPVAlbumArt {{24, 59}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                  CreativeWorkCommons_CoverArtTiltKit.CoverArtTiltView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Components.UI.CoverArtNowPlayingView lbl=Inspect cover art
+                                                    NowPlaying_ECMKit.MaskView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Components.UI.CoverArtNowPlayingView lbl=
+                                                      _TtCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Encore.ImageView lbl=
+                                                        UIImageView {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                        _TtCCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView15PlaceholderView {{0, 0}, {298, 298}} hid=0 a=0.0 id= lbl=
+                                                          SPTEncoreIconView {{117, 117}, {64, 64}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                          _UIScrollViewScrollIndicator {{1760343, 79}, {3, 409.5}} hid=0 a=0.0 id= lbl=Vertical scroll bar, 10,000 pages
+                                            UIView {{0, 0}, {3, 409.5}} hid=0 a=1.0 id= lbl=
+                                        _TtGC13Element_UIKit11ElementViewT_VV25NowPlaying_VisualSkipImpl21VisualGesturesElement5StateOS2_5Event_ {{0, 76}, {352, 415.5}} hid=1 a=1.0 id= lbl=
+                                          NowPlaying_VisualSkipImpl.VisualGesturesView {{0, 0}, {352, 415.5}} hid=1 a=1.0 id= lbl=
+                                            _TtC25NowPlaying_VisualSkipImplP33_EB498069F6D7C37146A58880D70DB7E418SpeedIndicatorView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                              SPTEncoreLabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                                UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                                      _TtC19NowPlaying_ViewImplP33_3E5EBAB9299803D7EB47D116DD65DB2A15PassThroughView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                        _TtGC13Element_UIKit11ElementViewVSo23NSDirectionalEdgeInsetsP_P__ {{0, 0}, {352, 782}} hid=1 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {352, 782}} hid=1 a=0.0 id= lbl=
+                                            NowPlaying_MixingTransitionImpl.MixingBackgroundView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                              UIVisualEffectView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                              UIStackView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                                NowPlaying_MixingTransitionImpl.NPVGradientView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                                                UIView {{0, 782}, {352, 0}} hid=0 a=1.0 id= lbl=
+                                                  NowPlaying_MixingTransitionImpl.NPVGradientView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+                                                  NowPlaying_MixingTransitionImpl.NPVGradientView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+                                                UIView {{0, 782}, {352, 0}} hid=0 a=1.0 id= lbl=
+                                                NowPlaying_MixingTransitionImpl.NPVGradientView {{0, 0}, {352, 1564}} hid=0 a=1.0 id= lbl=
+                                            UIView {{3, 76}, {346, 415.5}} hid=0 a=1.0 id= lbl=
+                                              NowPlaying_ECMKit.MaskView {{24, 59}, {298, 298}} hid=1 a=1.0 id= lbl=
+                                                _TtCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView {{0, 0}, {298, 298}} hid=0 a=1.0 id=Encore.ImageView lbl=
+                                                  UIImageView {{0, 0}, {298, 298}} hid=0 a=0.0 id= lbl=
+                                                  _TtCCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView15PlaceholderView {{0, 0}, {298, 298}} hid=0 a=1.0 id= lbl=
+                                                    SPTEncoreIconView {{117, 117}, {64, 64}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                      UIStackView {{0, 16}, {352, 60}} hid=0 a=1.0 id= lbl=
+                                        UIView {{0, 0}, {352, 60}} hid=0 a=1.0 id= lbl=
+                                          UIStackView {{12, 12}, {328, 48}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI25CloseControlsElementPropsP_P__ {{0, 0}, {88, 48}} hid=0 a=1.0 id= lbl=
+                                              UIStackView {{0, 0}, {88, 48}} hid=0 a=1.0 id= lbl=
+                                                _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Expand the Now Playing View
+                                                  _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {48, 48}} hid=0 a=1.0 id=now-playing-toggle-button lbl=Expand the Now Playing View
+                                                    UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                      _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{14, 12}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                        _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                          SPTEncoreIconView {{0, 2}, {20, 20}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                _TtGC13Element_UIKit11ElementViewT_P_P__ {{40, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Close the Now Playing View
+                                                  _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {48, 48}} hid=0 a=1.0 id=now-playing-minimize-button lbl=Close the Now Playing View
+                                                    UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                      _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{14, 12}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                        _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                          SPTEncoreIconView {{0, 2}, {20, 20}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{130, 0}, {88, 48}} hid=0 a=1.0 id= lbl=Liked Songs
+                                              LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {88, 48}} hid=0 a=1.0 id=now-playing-navigation-unit-title-label lbl=Liked Songs
+                                                UIView {{0, 0}, {88, 48}} hid=0 a=1.0 id= lbl=
+                                                  _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {88, 48}} hid=0 a=1.0 id= lbl=
+                                                    UIImageView {{44, 24}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                    _TtCO19LegacyUI_ECMCoreKit5Views12MarqueeLabel {{0, 0}, {88, 48}} hid=0 a=1.0 id= lbl=
+                                                      LegacyUI_ECMCoreKit.MarqueeLabelFadeMaskView {{0, 0}, {88, 48}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{10, 16}, {68, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Liked Songs
+                                                          UILabel {{0, 0}, {68, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Liked Songs
+                                                    UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                  _TtCO19LegacyUI_ECMCoreKit5Views12MarqueeLabel {{0, 0}, {20, 0}} hid=1 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.MarqueeLabelFadeMaskView {{0, 0}, {20, 0}} hid=0 a=1.0 id= lbl=
+                                                      SPTEncoreLabel {{10, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                                        UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{280, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Open the Context Menu
+                                              _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {48, 48}} hid=0 a=1.0 id=Context menu lbl=Open the Context Menu
+                                                UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                  _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{14, 12}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                    _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                      SPTEncoreIconView {{0, 2}, {20, 20}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                      UIStackView {{3, 491.5}, {346, 236}} hid=0 a=1.0 id=npv.bottomStackView lbl=
+                                        UIView {{0, 0}, {346, 64}} hid=0 a=1.0 id= lbl=
+                                          UIStackView {{12, 8}, {320, 48}} hid=0 a=1.0 id= lbl=
+                                            UIStackView {{0, 0}, {320, 48}} hid=0 a=1.0 id= lbl=
+                                              _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI21ImageDataElementInputP_P__ {{12, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Inspect cover art
+                                                CreativeWorkCommons_CoverArtTiltKit.CoverArtTiltView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Inspect cover art
+                                                  _TtC22NowPlaying_ElementsKitP33_1D6A1393FEB35D7207F503DA17E7748E14ImageViewProxy {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                    _TtCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView {{0, 0}, {48, 48}} hid=0 a=1.0 id=Encore.ImageView lbl=
+                                                      UIImageView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                      _TtCCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView15PlaceholderView {{0, 0}, {48, 48}} hid=0 a=0.0 id= lbl=
+                                                        SPTEncoreIconView {{12, 12}, {24, 24}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                              UIView {{60, 24}, {12, 0}} hid=0 a=1.0 id= lbl=
+                                              _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI14TrackInfoInputP_P__ {{72, 1}, {188, 46}} hid=0 a=1.0 id= lbl=
+                                                _TtC22NowPlaying_ElementsKitP33_30CB9B98194BF0B33817EB0CCEECFB5922TrackInfoContainerView {{0, 0}, {188, 46}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {188, 46}} hid=0 a=1.0 id= lbl=
+                                                    _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {188, 26.5}} hid=0 a=1.0 id=now-playing-title-label lbl=Butcher Vanity - 60's Version
+                                                      UILabel {{0, 0}, {277, 26.5}} hid=0 a=1.0 id= lbl=Butcher Vanity - 60's Version
+                                                    UIStackView {{0, 26.5}, {0, 19.5}} hid=1 a=1.0 id= lbl=
+                                                      NowPlaying_ECMKit.JamListeningAlongLiveBadgeView {{0, -2}, {41.5, 16}} hid=1 a=1.0 id=Components.UI.JamListeningAlongLiveBadge lbl=Live audio event is live
+                                                        UIStackView {{4, 1}, {33.5, 14}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 2}, {10, 10}} hid=0 a=1.0 id=Components.UI.PlayIndicator lbl=
+                                                            _TtGCE28EncoreConsumerMobile_BaseKitO19LegacyUI_ECMCoreKit5Views21StatefulAnimationView_OOS_13PlayIndicator5State_ {{0, 0}, {10, 10}} hid=0 a=1.0 id= lbl=
+                                                              Lottie.LottieAnimationView {{0, 0}, {10, 10}} hid=0 a=1.0 id= lbl=
+                                                          SPTEncoreLabel {{14, 0}, {19.5, 14}} hid=0 a=1.0 id=Encore.Label lbl=Live
+                                                            UILabel {{0, 0}, {19.5, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Live
+                                                      SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                      SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                      UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {12, 12}} hid=0 a=1.0 id=Components.UI.ExplicitIcon lbl=E
+                                                          UILabel {{0, 0}, {12, 12}} hid=0 a=1.0 id=Components.UI.ExplicitIcon-internal lbl=E
+                                                      UIView {{0, 0}, {12, 12}} hid=1 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{0, 0}, {12, 12}} hid=0 a=1.0 id=Components.UI.19andOverIcon lbl=19
+                                                          UILabel {{0, 0}, {12, 12}} hid=0 a=1.0 id=Components.UI.19andOverIcon-internal lbl=19
+                                                      NowPlaying_ECMKit.SpeedBadgeIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=now-playing-speed-badge lbl=
+                                                        UIImageView {{0, 0}, {12, 12}} hid=0 a=1.0 id=now-playing-speed-badge-icon lbl=
+                                                      SPTEncoreIconView {{0, 0}, {12, 12}} hid=1 a=1.0 id=Encore.IconView lbl=
+                                                    _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 26.5}, {188, 19.5}} hid=0 a=1.0 id=now-playing-subtitle-label lbl=Matt Dusk
+                                                      UILabel {{0, 0}, {64.5, 19.5}} hid=0 a=1.0 id= lbl=Matt Dusk
+                                              _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI17SkipAdButtonPropsP_P__ {{266, 7.5}, {50, 32.5}} hid=1 a=1.0 id= lbl=Skip ahead
+                                                _TtCCO22NowPlaying_ElementsKit10NowPlaying6Button7Primary {{0, 0}, {50, 32.5}} hid=1 a=1.0 id=Encore.Button.Primary lbl=Skip ahead
+                                                  UIView {{0, 0}, {50, 32.5}} hid=0 a=1.0 id= lbl=
+                                                    UIStackView {{13, 8}, {24, 16.5}} hid=0 a=1.0 id= lbl=
+                                                      UIStackView {{0, 0}, {24, 16.5}} hid=0 a=1.0 id= lbl=
+                                                        SPTEncoreIconView {{0, 0.5}, {16, 16}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                                        SPTEncoreLabel {{24, 0}, {0, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Skip ahead
+                                                          UILabel {{0, 0}, {0, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Skip ahead
+                                              _TtGC13Element_UIKit11ElementViewT_P_P__ {{266, 0}, {20, 48}} hid=1 a=1.0 id= lbl=Don’t play this
+                                                _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {20, 48}} hid=1 a=1.0 id=feedback_headunit_right_ban_button_accessibility_identifier lbl=Don’t play this
+                                                  UIView {{0, 0}, {20, 48}} hid=0 a=1.0 id= lbl=
+                                                    _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 12}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                      _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {20, 24}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                        SPTEncoreIconView {{0, 2}, {20, 20}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                              _TtGC13Element_UIKit11ElementViewT_P_P__ {{272, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Added to playlist
+                                                UIButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Components.UI.AddToButton lbl=Added to playlist
+                                                  _TtGC16Encore_MotionKit25StateMicroInteractionViewO28EncoreConsumerMobile_BaseKit16AddToButtonState_ {{-13.5, -13.5}, {75, 74.5}} hid=0 a=1.0 id= lbl=
+                                                    Lottie.LottieAnimationView {{0, 0}, {75, 74.5}} hid=0 a=1.0 id= lbl=
+                                                  UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                        UIView {{0, 64}, {346, 40}} hid=0 a=1.0 id= lbl=
+                                          _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI16DataElementPropsP_P__ {{24, 0}, {298, 40}} hid=0 a=1.0 id= lbl=
+                                            UIView {{0, 0}, {298, 40}} hid=0 a=1.0 id= lbl=
+                                              _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {298, 40}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {298, 40}} hid=0 a=1.0 id=Components.UI.ProgressBarUnitNowPlaying lbl=
+                                                  UIView {{0, 0}, {298, 40}} hid=0 a=1.0 id= lbl=
+                                                    UIView {{0, 0}, {298, 10}} hid=0 a=1.0 id= lbl=
+                                                    _TtCO17NowPlaying_ECMKit11ProgressBar6Slider {{-2, 10}, {302, 17}} hid=0 a=1.0 id=SPTNowPlayingSliderV2 lbl=Track position
+                                                      _UISlideriOSVisualElement {{0, 0}, {302, 17}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{80.774882302126997, 7}, {218.22511769787303, 4}} hid=0 a=1.0 id= lbl=
+                                                          UIImageView {{-77.774882302126997, 0}, {296, 4}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{3, 7}, {77.774882302126983, 4}} hid=0 a=1.0 id= lbl=
+                                                          UIImageView {{0, 0}, {296, 4}} hid=0 a=1.0 id= lbl=
+                                                        UISliderImageView {{74.774882302126983, 3}, {12, 12}} hid=0 a=1.0 id= lbl=
+                                                      NowPlaying_ECMKit.SliderBufferingAnimationView {{86.774882302126997, 7}, {215.22511769787303, 4}} hid=1 a=1.0 id= lbl=
+                                                        UIView {{0, 0}, {0, 4}} hid=0 a=1.0 id= lbl=
+                                                    NowPlaying_ECMKit.PassThroughStackView {{0, 26}, {298, 14}} hid=0 a=1.0 id= lbl=
+                                                      SPTEncoreLabel {{0, 0}, {21.5, 14}} hid=0 a=1.0 id=now-playing-time-take-label lbl=0:48
+                                                        UILabel {{0, 0}, {21.5, 14}} hid=0 a=1.0 id=now-playing-time-take-label-internal lbl=0:48
+                                                      UIView {{21.5, 0}, {251, 14}} hid=0 a=1.0 id= lbl=
+                                                      SPTEncoreLabel {{272.5, 0}, {25.5, 14}} hid=0 a=1.0 id=now-playing-time-remaning-label lbl=-2:19
+                                                        UILabel {{0, 0}, {25.5, 14}} hid=0 a=1.0 id=now-playing-time-remaning-label-internal lbl=-2:19
+                                                    UIView {{0, 0}, {32, 22}} hid=1 a=1.0 id= lbl=
+                                                      LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 4}, {32, 14}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{0, 0}, {32, 14}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 7}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                                          LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {32, 14}} hid=0 a=1.0 id= lbl=
+                                                            UIView {{0, 0}, {32, 14}} hid=0 a=1.0 id= lbl=
+                                                              UIView {{0, 2.5}, {9, 9}} hid=0 a=1.0 id= lbl=
+                                                              SPTEncoreLabel {{13, 0}, {19, 14}} hid=0 a=1.0 id=Encore.Label lbl=Live
+                                                                UILabel {{0, 0}, {19, 14}} hid=0 a=1.0 id=Encore.Label-internal lbl=Live
+                                        UIView {{0, 104}, {346, 88}} hid=0 a=1.0 id= lbl=
+                                          UIStackView {{12, 16}, {322, 64}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI16DataElementPropsP_P__ {{0, 8}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                  LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                    UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Components.UI.ShuffleButton lbl=Shuffle tracks
+                                                        UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{22, 38}, {4, 4}} hid=1 a=1.0 id= lbl=
+                                                        SPTEncoreLabel {{24, 44}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                                          UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{-2, -2}, {24, 24}} hid=1 a=1.0 id= lbl=Progress halted
+                                                        UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI16DataElementPropsP_P__ {{60.5, 4}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                                _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=Previous track
+                                                  _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {56, 56}} hid=0 a=1.0 id=SPTNowPlayingPreviousTrackButton lbl=Previous track
+                                                    UIView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                                      _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{14, 12}, {28, 32}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                        _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {28, 32}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                          SPTEncoreIconView {{0, 2}, {28, 28}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{129, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                NowPlaying_ElementsKit.AnimatedView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                UIView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                  EncoreConsumerMobile_BaseKit.PlayButtonView {{0, 0}, {64, 64}} hid=0 a=1.0 id=SPTNowPlayingPlayButton lbl=Play
+                                                    EncoreConsumerMobile_BaseKit.MixedPlayButtonDecorationView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      EncoreConsumerMobile_BaseKit.HoleView {{-8.5, -9}, {81.5, 81.5}} hid=1 a=1.0 id= lbl=
+                                                      EncoreConsumerMobile_BaseKit.GlowRingView {{-16, -16}, {96, 96}} hid=1 a=1.0 id= lbl=
+                                                        UIImageView {{0, 0}, {96, 96}} hid=0 a=1.0 id= lbl=
+                                                      EncoreConsumerMobile_BaseKit.GreenRingView {{-16, -16}, {96, 96}} hid=1 a=1.0 id= lbl=
+                                                    _TtC28EncoreConsumerMobile_BaseKitP33_BBC54DE3D84AB371D20602D20A59917015CondensedButton {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=Play
+                                                      UIImageView {{0, 0}, {64, 64}} hid=0 a=1.0 id= lbl=
+                                                      EncoreConsumerMobile_BaseKit.BrushedMetalView {{0, 0}, {64, 64}} hid=1 a=1.0 id= lbl=
+                                                      _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{16, 16}, {32, 32}} hid=1 a=1.0 id= lbl=Progress halted
+                                                        UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                                    UIView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                      UIImageView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI16DataElementPropsP_P__ {{205.5, 4}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                                _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=Next track
+                                                  _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {56, 56}} hid=0 a=1.0 id=SPTNowPlayingNextTrackButton lbl=Next track
+                                                    UIView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                                      _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{14, 12}, {28, 32}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                        _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {28, 32}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                          SPTEncoreIconView {{0, 2}, {28, 28}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                            _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI16DataElementPropsP_P__ {{274, 8}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                                _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Repeat
+                                                  _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Nowplaying-RepeatButton lbl=Repeat
+                                                    UIImageView {{12, 12}, {24, 24}} hid=0 a=1.0 id= lbl=
+                                                    UIView {{22, 38}, {4, 4}} hid=1 a=1.0 id= lbl=
+                                                    SPTEncoreLabel {{24, 44}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                                      UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                                        UIView {{0, 192}, {346, 44}} hid=0 a=1.0 id= lbl=
+                                          UIStackView {{12, 0}, {326, 44}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 4}, {47, 36}} hid=0 a=1.0 id= lbl=Connect to a device
+                                              Connect_EntryPointsImpl.ConnectButtonOutputSwitcherViewHolder {{0, 0}, {47, 36}} hid=0 a=1.0 id=Components.ConnectButtonOutputSwitcher lbl=Connect to a device
+                                                _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {47, 36}} hid=0 a=1.0 id=Components.ConnectButtonOutputSwitcher lbl=Devices Available
+                                                  UIView {{0, 0}, {47, 36}} hid=0 a=1.0 id= lbl=
+                                                    UIView {{0, 0}, {47, 36}} hid=0 a=1.0 id= lbl=
+                                                      LegacyUI_ECMCoreKit.AutoLayoutStackView {{12, 0}, {19, 36}} hid=0 a=1.0 id= lbl=
+                                                        UIView {{0, 8.5}, {19, 19}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {19, 19}} hid=0 a=1.0 id= lbl=
+                                                            UIImageView {{0, 0}, {19, 19}} hid=0 a=1.0 id= lbl=
+                                                          _TtCO19LegacyUI_ECMCoreKit5Views12MarqueeLabel {{0, 0}, {16, 0}} hid=1 a=1.0 id= lbl=
+                                                            LegacyUI_ECMCoreKit.MarqueeLabelFadeMaskView {{0, 0}, {16, 0}} hid=0 a=1.0 id= lbl=
+                                                              SPTEncoreLabel {{8, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                                                UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                                                  UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                            UIView {{47, 22}, {188, 0}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{235, 0}, {44, 44}} hid=1 a=1.0 id= lbl=Create a clip
+                                              _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {44, 44}} hid=1 a=1.0 id=nowplaying-npv-media-trimmer-navigation-button lbl=Create a clip
+                                                UIImageView {{13, 13}, {18, 18}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{235, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Share
+                                              _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 0}, {44, 44}} hid=0 a=1.0 id=ShareButtonNowPlayingView lbl=Share
+                                                UIImageView {{13, 13}, {18, 18}} hid=0 a=1.0 id= lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{279, 6}, {47, 32}} hid=0 a=1.0 id= lbl=Queue
+                                              _TtCOOOE27Queue_QueueButtonElementKitO19LegacyUI_ECMCoreKit10Components21QueueButtonNowPlaying2UI7Private7Control {{0, 0}, {47, 32}} hid=0 a=1.0 id=QueueButtonNowPlaying lbl=Queue
+                                                UIView {{0, 0}, {47, 32}} hid=0 a=1.0 id= lbl=
+                                                  UIView {{0, 0}, {39, 32}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.AutoLayoutStackView {{8, 0}, {31, 32}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 7}, {31, 18}} hid=0 a=1.0 id= lbl=
+                                                        _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{0, 9}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                                          _UISystemBackgroundView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                                          UIView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                                              UIView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                                                SPTEncoreLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id=Encore.Label lbl=
+                                                        UIView {{3, 0}, {28, 18}} hid=0 a=1.0 id= lbl=
+                                                          SPTEncoreIconView {{5, 0}, {18, 18}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{326, 6}, {32, 32}} hid=1 a=1.0 id= lbl=
+                                              _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {32, 32}} hid=1 a=1.0 id=NowPlaying.LeaveJamButton lbl=
+                                                UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                                                  _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{16, 8}, {0, 16}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                                    _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {0, 16}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{161, 22}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                            UIView {{235, 22}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                      UIView {{0, 727.5}, {352, 54.5}} hid=0 a=1.0 id= lbl=
+                          Element_List.CollectionViewCell {{16, 732.5}, {320, 312.5}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGCS_14AnyBaseElementO20NowPlaying_ScrollAPI20NowPlayingScrollDataOS_6NoData__ {{0, 0}, {320, 312.5}} hid=0 a=1.0 id= lbl=
+                              _TtGC13Element_UIKit11ElementViewO20NowPlaying_ScrollAPI20NowPlayingScrollDataP_P__ {{0, 0}, {320, 312.5}} hid=0 a=1.0 id= lbl=event: Live events, Matt Dusk, date: Nov 29, 2026 – Apr 17, 2027, 27 events
+                                LegacyUI_ECMCoreKit.InteractableLayoutBackingButton {{0, 0}, {320, 312.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard lbl=event: Live events, Matt Dusk, date: Nov 29, 2026 – Apr 17, 2027, 27 events
+                                  UIView {{0, 0}, {320, 312.5}} hid=0 a=1.0 id= lbl=
+                                  LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {320, 312.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard lbl=
+                                    UIView {{0, 0}, {320, 312.5}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 0}, {320, 213.5}} hid=0 a=1.0 id= lbl=
+                                        _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815ImageViewHolder {{0, 0}, {320, 213.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard.artwork lbl=
+                                          _TtC19LegacyUI_ECMCoreKitP33_3DFE6A8953CA91BDEBA7A38450631F5815EncoreImageView {{0, 0}, {320, 213.5}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {320, 213.5}} hid=1 a=1.0 id= lbl=
+                                            SPTEncoreIconView {{80, 53.5}, {160, 106.5}} hid=0 a=1.0 id=Encore.IconView lbl=
+                                          LegacyUI_ECMCoreKit.GradientView {{0, -100}, {320, 313.5}} hid=0 a=1.0 id= lbl=
+                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {320, 213.5}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {320, 213.5}} hid=0 a=1.0 id= lbl=
+                                            UIView {{0, 0}, {320, 59.5}} hid=0 a=1.0 id= lbl=
+                                              LegacyUI_ECMCoreKit.AutoLayoutStackView {{20, 20}, {280, 19.5}} hid=0 a=1.0 id= lbl=
+                                                UIView {{0, 0}, {280, 19.5}} hid=0 a=1.0 id= lbl=
+                                                  SPTEncoreLabel {{0, 0}, {73.5, 19.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard.title lbl=Live events
+                                                    UILabel {{0, 0}, {73.5, 19.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard.title-internal lbl=Live events
+                                                  UIView {{73.5, 4}, {206.5, 12}} hid=0 a=1.0 id= lbl=
+                                                  LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {45, 29}} hid=1 a=1.0 id=Components.UI.OnTourEventCard.seeAllButton lbl=
+                                                    UIView {{0, 0}, {45, 29}} hid=0 a=1.0 id= lbl=
+                                                      UIView {{0, 0}, {45, 29}} hid=0 a=1.0 id= lbl=
+                                                        _TtC19LegacyUI_ECMCoreKitP33_7AC6ABDB5A3E514EA5239D6986C3C90912EncoreButton {{4, 0}, {37, 29}} hid=0 a=1.0 id= lbl=See all
+                                                          UIButtonLabel {{0, 6}, {37, 17}} hid=0 a=1.0 id= lbl=See all
+                                            UIView {{0, 59.5}, {320, 154}} hid=0 a=1.0 id= lbl=
+                                      UIView {{0, 213.5}, {320, 99}} hid=0 a=1.0 id= lbl=
+                                        LegacyUI_ECMCoreKit.AutoLayoutStackView {{20, 20}, {293, 59}} hid=0 a=1.0 id= lbl=
+                                          UIView {{0, 0}, {293, 59}} hid=0 a=1.0 id= lbl=
+                                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {148, 59}} hid=0 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {148, 59}} hid=0 a=1.0 id= lbl=
+                                                SPTEncoreLabel {{0, 0}, {82, 22}} hid=0 a=1.0 id=Encore.Label lbl=Matt Dusk
+                                                  UILabel {{0, 0}, {82, 22}} hid=0 a=1.0 id=Encore.Label-internal lbl=Matt Dusk
+                                                SPTEncoreLabel {{0, 26}, {148, 16.5}} hid=0 a=1.0 id=Encore.Label lbl=Nov 29, 2026 – Apr 17, 2027
+                                                  UILabel {{0, 0}, {148, 16.5}} hid=0 a=1.0 id=Encore.Label-internal lbl=Nov 29, 2026 – Apr 17, 2027
+                                                SPTEncoreLabel {{0, 42.5}, {52.5, 16.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard.subtitle lbl=27 events
+                                                  UILabel {{0, 0}, {52.5, 16.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard.subtitle-internal lbl=27 events
+                                            UIView {{148, 25.5}, {35.5, 8}} hid=0 a=1.0 id= lbl=
+                                            _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{183.5, 13}, {109.5, 32.5}} hid=0 a=1.0 id=Encore.StackView lbl=
+                                              _TtGC13Element_UIKit11ElementViewV10Foundation3URLP_P__ {{0, 0}, {48, 48}} hid=1 a=1.0 id= lbl=Add
+                                                UIButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Components.UI.AddToButton lbl=Add
+                                                  _TtGC16Encore_MotionKit25StateMicroInteractionViewO28EncoreConsumerMobile_BaseKit16AddToButtonState_ {{-4, -4}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                                    Lottie.LottieAnimationView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                                  UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                              UIView {{0, 0}, {109.5, 32.5}} hid=0 a=1.0 id= lbl=
+                                                LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {96.5, 32.5}} hid=0 a=1.0 id=Components.UI.OnTourEventCard.actions lbl=
+                                                  UIView {{0, 0}, {96.5, 32.5}} hid=0 a=1.0 id= lbl=
+                                                    LegacyUI_ECMCoreKit.CallToActionButton {{0, 0}, {96.5, 32.5}} hid=0 a=1.0 id= lbl=Find tickets
+                                                      UIButtonLabel {{15.5, 7.5}, {65, 17}} hid=0 a=1.0 id= lbl=Find tickets
+                                  UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                          UIView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                            UIStackView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                              NowPlaying_ScrollImpl.NPVGradientView {{0, 0}, {352, 782}} hid=0 a=1.0 id= lbl=
+                              UIView {{0, 782}, {352, 0}} hid=0 a=1.0 id= lbl=
+                                NowPlaying_ScrollImpl.NPVGradientView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+                                NowPlaying_ScrollImpl.NPVGradientView {{0, 0}, {352, 0}} hid=0 a=0.0 id= lbl=
+                              UIView {{0, 782}, {352, 0}} hid=0 a=1.0 id= lbl=
+                          _UIScrollViewScrollIndicator {{-39, 776}, {36, 3}} hid=0 a=0.0 id= lbl=Horizontal scroll bar, 1 page
+                            UIView {{0, 0}, {36, 3}} hid=0 a=1.0 id= lbl=
+                        UIView {{8, 734}, {336, 48}} hid=0 a=1.0 id= lbl=
+                _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore15PassthroughView {{0, 0}, {352, 66}} hid=0 a=1.0 id=now-playing-sticky-header lbl=
+                  UIStackView {{0, 0}, {352, 0}} hid=1 a=1.0 id= lbl=
+                    UIView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+                  UIStackView {{0, 0}, {352, 66}} hid=1 a=1.0 id= lbl=
+                    UIView {{0, 0}, {352, 64}} hid=0 a=1.0 id= lbl=
+                      UIView {{0, 0}, {352, 64}} hid=0 a=1.0 id= lbl=
+                      UIStackView {{16, 8}, {328, 52}} hid=0 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI17VideoElementPropsP_P__ {{-99.5, -2}, {99.5, 56}} hid=1 a=1.0 id= lbl=
+                          SPTVideoSurfaceImpl {{0, 0}, {99.5, 56}} hid=1 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {216, 52}} hid=0 a=1.0 id= lbl=
+                          UIStackView {{0, 0}, {216, 52}} hid=0 a=1.0 id= lbl=
+                            UIStackView {{0, 0}, {216, 52}} hid=0 a=1.0 id=ScrollStickyHeader.ContentView lbl=
+                              _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {216, 19.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Butcher Vanity - 60's Version
+                                UILabel {{0, 0}, {180, 19.5}} hid=0 a=1.0 id= lbl=Butcher Vanity - 60's Version
+                              _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 23.5}, {216, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Matt Dusk
+                                UILabel {{0, 0}, {55.5, 16.5}} hid=0 a=1.0 id= lbl=Matt Dusk
+                              UIView {{0, 44}, {216, 8}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 52}, {4, 12}} hid=1 a=1.0 id= lbl=
+                              Connect_EntryPointsImpl.ConnectStateView {{-4, 4}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                  UIStackView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                    UIView {{-16, 0}, {16, 0}} hid=1 a=1.0 id= lbl=
+                                      UIImageView {{4, -6}, {12, 12}} hid=0 a=1.0 id= lbl=
+                                    _TtCO19LegacyUI_ECMCoreKit5Views12MarqueeLabel {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                      LegacyUI_ECMCoreKit.MarqueeLabelFadeMaskView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                        SPTEncoreLabel {{4, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label lbl=
+                                          UILabel {{0, 0}, {0, 0}} hid=0 a=1.0 id=Encore.Label-internal lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{224, 2}, {48, 48}} hid=0 a=1.0 id= lbl=Added to playlist
+                          UIButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Components.UI.AddToButton lbl=Added to playlist
+                            _TtGC16Encore_MotionKit25StateMicroInteractionViewO28EncoreConsumerMobile_BaseKit16AddToButtonState_ {{-4, -4}, {56, 56}} hid=0 a=1.0 id= lbl=
+                              Lottie.LottieAnimationView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                            UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{280, 2}, {48, 48}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                              EncoreConsumerMobile_BaseKit.PlayButtonView {{0, 0}, {48, 48}} hid=0 a=1.0 id=SPTNowPlayingPlayButton lbl=Play
+                                EncoreConsumerMobile_BaseKit.MixedPlayButtonDecorationView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                  EncoreConsumerMobile_BaseKit.HoleView {{-6.5, -6.5}, {61.5, 61.5}} hid=1 a=1.0 id= lbl=
+                                  EncoreConsumerMobile_BaseKit.GlowRingView {{-15, -15}, {78, 78}} hid=1 a=1.0 id= lbl=
+                                    UIImageView {{0, 0}, {78, 78}} hid=0 a=1.0 id= lbl=
+                                  EncoreConsumerMobile_BaseKit.GreenRingView {{-15, -15}, {78, 78}} hid=1 a=1.0 id= lbl=
+                                _TtC28EncoreConsumerMobile_BaseKitP33_BBC54DE3D84AB371D20602D20A59917015CondensedButton {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Play
+                                  EncoreConsumerMobile_BaseKit.BrushedMetalView {{0, 0}, {48, 48}} hid=1 a=1.0 id= lbl=
+                                  UIImageView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                  _TtC19LegacyUI_ECMCoreKitP33_0AD51B0D3CEB360ACF8EFC61B6327ADC11SpinnerView {{12, 12}, {24, 24}} hid=1 a=1.0 id= lbl=Progress halted
+                                    UIImageView {{0, 0}, {20, 20}} hid=0 a=1.0 id= lbl=
+                                  UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                UIView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                                  UIImageView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                    _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 64}, {352, 2}} hid=0 a=1.0 id= lbl=
+                      UIView {{0, 0}, {352, 2}} hid=0 a=1.0 id=Components.UI.ProgressBarUnitNowPlaying lbl=
+                        _TtCO17NowPlaying_ECMKit11ProgressBar6Slider {{-2, 0}, {356, 2}} hid=0 a=1.0 id=SPTNowPlayingSliderV2 lbl=Track position
+                          _UISlideriOSVisualElement {{0, 0}, {356, 2}} hid=0 a=1.0 id= lbl=
+                            UIView {{94.214169919089414, 0}, {258.78583008091056, 2}} hid=0 a=1.0 id= lbl=
+                              UIImageView {{-91.214169919089414, 0}, {350, 2}} hid=0 a=1.0 id= lbl=
+                            UIView {{3, 0}, {91.214169919089429, 2}} hid=0 a=1.0 id= lbl=
+                              UIImageView {{0, 0}, {350, 2}} hid=0 a=1.0 id= lbl=
+                            UISliderImageView {{94.214169919089429, 1}, {0, 0}} hid=0 a=1.0 id= lbl=
+                          NowPlaying_ECMKit.SliderBufferingAnimationView {{94.214169919089414, 0}, {261.78583008091056, 2}} hid=1 a=1.0 id= lbl=
+                            UIView {{0, 0}, {0, 2}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {352, 0}} hid=0 a=0.0 id= lbl=
+                    UIView {{0, 0}, {352, 0}} hid=0 a=1.0 id= lbl=
+  SPTSnackbarAnimationView {{0, 0}, {880, 810}} hid=0 a=1.0 id= lbl=
+  UIView {{0, 0}, {880, 810}} hid=0 a=1.0 id=MainWindowAnimationView lbl=
+
+=== WINDOW SPSideWindow {{0, 0}, {200, 810}} level=1 key=1
+VC UIViewController view={{0, 0}, {200, 810}}
+SPSideWindow {{0, 0}, {200, 810}} hid=0 a=1.0 id= lbl=
+  UITransitionView {{0, 0}, {200, 810}} hid=0 a=1.0 id= lbl=
+    UIDropShadowView {{0, 0}, {200, 810}} hid=0 a=1.0 id= lbl=
+      UIView {{0, 0}, {200, 810}} hid=0 a=1.0 id= lbl=
+        SPSidebar {{0, 0}, {200, 810}} hid=0 a=1.0 id=SpotifyiPad.sidebar lbl=
+          UILabel {{20, 36}, {176, 30}} hid=0 a=1.0 id= lbl=Spotify
+          UIButton {{8, 90}, {184, 44}} hid=0 a=1.0 id=SpotifyiPad.side.Home lbl=Home
+            _UISystemBackgroundView {{0, 0}, {184, 44}} hid=0 a=1.0 id= lbl=
+            UIImageView {{12, 10.5}, {27.5, 23}} hid=0 a=1.0 id=house.fill lbl=home
+            UILabel {{51.5, 13}, {41, 18}} hid=0 a=1.0 id= lbl=Home
+          UIButton {{8, 138}, {184, 44}} hid=0 a=1.0 id=SpotifyiPad.side.Search lbl=Search
+            _UISystemBackgroundView {{0, 0}, {184, 44}} hid=0 a=1.0 id= lbl=
+            UIImageView {{12, 11.5}, {22.5, 21.5}} hid=0 a=1.0 id=magnifyingglass lbl=Search
+            UILabel {{46.5, 13}, {48, 18}} hid=0 a=1.0 id= lbl=Search
+          UIButton {{8, 186}, {184, 44}} hid=0 a=1.0 id=SpotifyiPad.side.Your Library lbl=Your Library
+            _UISystemBackgroundView {{0, 0}, {184, 44}} hid=0 a=1.0 id= lbl=
+            UIImageView {{12, 10}, {27.5, 24}} hid=0 a=1.0 id=books.vertical.fill lbl=Bookshelf
+            UILabel {{51.5, 13}, {83, 18}} hid=0 a=1.0 id= lbl=Your Library
+          UIButton {{8, 234}, {184, 44}} hid=0 a=1.0 id=SpotifyiPad.side.Premium lbl=Premium
+            _UISystemBackgroundView {{0, 0}, {184, 44}} hid=0 a=1.0 id= lbl=
+            UIImageView {{12, 10.5}, {29, 21.5}} hid=0 a=1.0 id=crown.fill lbl=crown.fill
+            UILabel {{53, 13}, {61, 18}} hid=0 a=1.0 id= lbl=Premium
+          UIButton {{8, 282}, {184, 44}} hid=0 a=1.0 id=SpotifyiPad.side.Create lbl=Create
+            _UISystemBackgroundView {{0, 0}, {184, 44}} hid=0 a=1.0 id= lbl=
+            UIImageView {{12, 10.5}, {22.5, 22.5}} hid=0 a=1.0 id=plus.circle.fill lbl=add
+            UILabel {{46.5, 13}, {46, 18}} hid=0 a=1.0 id= lbl=Create
+
+=== WINDOW UITextEffectsWindow {{0, 0}, {1080, 810}} level=10 key=0
+VC UIInputWindowController view={{0, 0}, {1080, 810}}
+  VC UIEditingOverlayViewController view={{0, 0}, {1080, 810}}
+UITextEffectsWindow {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+  UIInputSetContainerView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+    UIInputSetHostView {{0, 810}, {1080, 0}} hid=0 a=1.0 id= lbl=
+    UIEditingOverlayGestureView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+      PKPencilSqueezeContainerViewOverlay {{0, 0}, {1080, 810}} hid=1 a=1.0 id= lbl=
+      PKTContainerView {{0, 0}, {1080, 810}} hid=1 a=1.0 id= lbl=

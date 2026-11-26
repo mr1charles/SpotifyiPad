@@ -1,0 +1,296 @@
+screen {{0, 0}, {1080, 810}} idiom=1
+
+=== WINDOW ContainerUI_RootUIInternalImpl.MainWindow {{0, 0}, {1080, 810}} level=0 key=1
+VC ContainerUI_RootUIInternalImpl.RootViewController view={{0, 0}, {1080, 810}}
+  VC ClientChrome_ChromeContainerKit.ClientChromeViewController view={{0, 0}, {1080, 810}}
+    VC MainUI_TabBarUIImpl.PrimaryContentContainer view={{0, 0}, {1080, 810}}
+      VC MainUI_TabBarUIImpl.InnerContainer view={{8, 28}, {1064, 782}}
+        VC MainUI_TabBarUIImpl.MainUIContainer view={{0, 0}, {1064, 782}}
+          VC NavigationUI_TabBarImpl.TabBarContainerImpl view={{0, 0}, {1064, 782}}
+            VC SPNavigationController view={{0, 0}, {1064, 782}}
+              VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 0}, {1064, 782}}
+                VC Tome_PageTemplateImpl.LoadableTemplateViewController view={{0, 0}, {1064, 782}}
+                  VC Home_FunkisPageImpl.FunkisViewController view={{0, 0}, {1064, 782}}
+                    VC Home_FunkisPageImpl.HomePageHostingViewController view={{0, 50}, {1064, 732}}
+                      VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 0}, {1064, 732}}
+                        VC Tome_PageTemplateImpl.LoadableTemplateViewController view={{0, 0}, {1064, 732}}
+                          VC Home_EvoPageImpl.EvoLoadableResourceViewController view={{0, 0}, {1064, 732}}
+              VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 0}, {1064, 782}}
+                VC Tome_PageTemplateImpl.LoadableTemplateViewController view={{0, 0}, {1064, 782}}
+                  VC ListUXPlatform_FreeTierPlaylistImpl.FTPViewController view={{0, 0}, {1064, 782}}
+                    VC SPTEntityHeaderViewController view={{0, -64}, {1064, 252}}
+                      VC SPTFreeTierPlaylistEncoreHeaderViewController view={{0, 0}, {1064, 252}}
+    VC LimitedExperienceIndicator_MessageBarRuntime.MessageBarViewController view={{0, 810}, {1080, 0}}
+    VC SPTBannerViewController view={{0, 0}, {1080, 0}}
+    VC NowPlaying_BarPageImpl.CompactNowPlayingViewController view={{707.5, 718}, {372.5, 92}}
+      VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 0}, {372.5, 76}}
+        VC NowPlaying_BarImpl.NowPlayingBarContainerViewController view={{0, 0}, {372.5, 76}}
+          VC NowPlaying_BarImpl.NowPlayingBarViewController view={{8, 0}, {356.5, 76}}
+            VC NowPlaying_BarImpl.ContentViewControllerImplementation view={{0, 0}, {356.5, 76}}
+              VC NowPlaying_BarImpl.DurationViewController view={{8, 74}, {340.5, 2}}
+      VC NowPlaying_BarImpl.SecondaryBarViewController view={{0, 0}, {372.5, 0}}
+    VC NowPlaying_ViewPageImpl.NowPlayingAttachmentContainer view={{1080, 0}, {0, 810}}
+    VC Navigation_PageAPIIntegrationImpl.MusicAppPageHostingViewController view={{0, 782}, {356.5, 782}}
+      VC NowPlaying_ViewImpl.NowPlayingViewContainerViewController view={{0, 0}, {356.5, 782}}
+        VC NowPlaying_ViewImpl.StickyHeaderViewControllerImpl view={{0, 0}, {356.5, 66}}
+        VC NowPlaying_ScrollImpl.NPVScrollViewController view={{0, 0}, {356.5, 782}}
+          VC NowPlaying_ScrollImpl.NPVBackgroundViewController view={{0, 0}, {356.5, 782}}
+          VC NowPlaying_ScrollImpl.NPVTapToScrollViewController view={{8, 734}, {340.5, 48}}
+          VC NowPlaying_ViewImpl.NowPlayingScrollHeader view={{0, 0}, {356.5, 782}}
+            VC NowPlaying_ViewImpl.NowPlayingViewController view={{0, 0}, {356.5, 782}}
+              VC NowPlaying_ContentLayerPlatformImpl.ContentLayerViewController view={{0, 0}, {356.5, 782}}
+              VC UIViewController view={{0, 0}, {356.5, 782}}
+              VC NowPlaying_ModesImpl.HeaderElementsUnit view={{0, 0}, {356.5, 60}}
+              VC NowPlaying_ModesImpl.InformationElementsUnit view={{0, 0}, {350.5, 64}}
+              VC NowPlaying_ModesImpl.DurationElementUnit view={{0, 64}, {350.5, 40}}
+              VC NowPlaying_ModesImpl.PlaybackControlsElementsUnit view={{0, 104}, {350.5, 88}}
+              VC NowPlaying_ModesImpl.FooterElementsUnit view={{0, 192}, {350.5, 44}}
+ContainerUI_RootUIInternalImpl.MainWindow {{0, 0}, {1080, 810}} hid=0 a=1.0 id=spotify-main-window lbl=
+  UITransitionView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+    UIDropShadowView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+      _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {1080, 810}} hid=0 a=1.0 id=rootViewController container lbl=
+        _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {1080, 810}} hid=0 a=1.0 id=App-Main-Content-View lbl=
+          _TtC19MainUI_TabBarUIImplP33_FD252D04A07ACEB7AD27A83269E8CFAF19TouchForwardingView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+            UIView {{8, 28}, {1064, 782}} hid=0 a=1.0 id= lbl=
+              UIView {{0, 0}, {1064, 782}} hid=0 a=1.0 id=barViewController container lbl=
+                UIView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                  UILayoutContainerView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                    UINavigationTransitionView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                      UIViewControllerWrapperView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                        _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {1064, 782}} hid=0 a=1.0 id= lbl=
+                              ListUXPlatform_FreeTierPlaylistImpl.FTPTouchCancellingCollectionView {{0, 0}, {1064, 782}} hid=0 a=1.0 id=SPTFreeTierPlaylistTableView lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 8}, {672, 40}} hid=0 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 48}, {672, 64}} hid=0 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 112}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 176}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 240}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 304}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 368}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 432}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 496}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 560}, {672, 64}} hid=1 a=1.0 id= lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 406}, {672, 64}} hid=0 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 470}, {672, 64}} hid=0 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 534}, {672, 64}} hid=0 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 368}, {672, 64}} hid=1 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 432}, {672, 64}} hid=1 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 496}, {672, 64}} hid=1 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 560}, {672, 64}} hid=1 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 560}, {672, 64}} hid=1 a=1.0 id=Playlist.ItemCell lbl=
+                                ListUXPlatform_FreeTierPlaylistImpl.ElementCollectionViewCell {{196, 112}, {672, 294}} hid=0 a=1.0 id= lbl=
+                                _UIScrollViewScrollIndicator {{3, 496}, {1055, 3}} hid=0 a=0.0 id= lbl=
+                              UIView {{0, -64}, {1064, 252}} hid=0 a=1.0 id=PL.Header lbl=
+                                UIView {{0, 0}, {1064, 252}} hid=0 a=1.0 id= lbl=
+                              VISREFTouchForwardingView {{0, 0}, {0, 0}} hid=0 a=1.0 id= lbl=
+                          Campfire_SharedByChipPresenterImpl.SharedByChipElementContainer {{532, 682}, {0, 0}} hid=1 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                              UIView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                    UIView {{0, 0}, {1064, 0}} hid=1 a=0.0 id= lbl=
+                      UIVisualEffectView {{0, 0}, {1064, 0}} hid=0 a=1.0 id= lbl=
+                        _UIVisualEffectBackdropView {{0, 0}, {1064, 0}} hid=0 a=1.0 id= lbl=
+                        _UIVisualEffectSubview {{0, 0}, {1064, 0}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {1064, 782}} hid=0 a=1.0 id=TabBarContainer.overlayView lbl=
+                  NavigationUI_TabBarImpl.TabBarGradientView {{0, 642}, {1064, 140}} hid=0 a=1.0 id=TabBarContainer.TabBarGradientView lbl=
+                  _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{8, 690}, {696, 76}} hid=0 a=1.0 id=TabBarContainer.stackView lbl=
+                    NavigationUI_TabBarImpl.TabBarView {{0, 0}, {696, 76}} hid=0 a=1.0 id=elements-tabs-view-identifier lbl=
+                      NavigationUI_TabBarImpl.TabBarRegularView {{0, 0}, {696, 76}} hid=0 a=1.0 id= lbl=
+                        UIImageView {{-22, -22}, {740, 120}} hid=0 a=1.0 id= lbl=
+                        UIVisualEffectView {{0, 0}, {696, 76}} hid=0 a=1.0 id= lbl=
+                          _UIVisualEffectBackdropView {{0, 0}, {696, 76}} hid=0 a=1.0 id= lbl=
+                        UIStackView {{0, 0}, {696, 76}} hid=0 a=1.0 id=tabs-container-view-identifier lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{0, 0}, {139, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {139, 76}} hid=0 a=1.0 id= lbl=Home
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {139, 76}} hid=0 a=1.0 id=TabBar.Item.Home lbl=Home
+                                UIStackView {{56, 17}, {27.5, 42}} hid=0 a=1.0 id= lbl=
+                                UIView {{74.5, 18}, {6, 6}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{139, 0}, {139.5, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {139.5, 76}} hid=0 a=1.0 id= lbl=Search
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {139.5, 76}} hid=0 a=1.0 id=TabBar.Item.Search lbl=Search
+                                UIStackView {{54, 17}, {31.5, 42}} hid=0 a=1.0 id= lbl=
+                                UIView {{75, 18}, {6, 6}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{278.5, 0}, {139, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {139, 76}} hid=0 a=1.0 id= lbl=Your Library
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {139, 76}} hid=0 a=1.0 id=TabBar.Item.Your Library lbl=Your Library
+                                UIStackView {{42.5, 17}, {54.5, 42}} hid=0 a=1.0 id= lbl=
+                                UIView {{74.5, 18}, {6, 6}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{417.5, 0}, {139.5, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {139.5, 76}} hid=0 a=1.0 id= lbl=Premium
+                              NavigationUI_TabBarImpl.TabBarItemElementView {{0, 0}, {139.5, 76}} hid=0 a=1.0 id=TabBar.Item.Premium lbl=Premium
+                                UIStackView {{49, 17}, {41, 42}} hid=0 a=1.0 id= lbl=
+                                UIView {{74.5, 18}, {6, 6}} hid=0 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGVS_22IdentifiableElementBoxV23NavigationUI_TabBarImpl17TabBarItemElement__ {{557, 0}, {139, 76}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit11ElementViewVV23NavigationUI_TabBarImpl17TabBarItemElement5PropsVS1_15TabBarItemStateOS2_5Event_ {{0, 0}, {139, 76}} hid=0 a=1.0 id= lbl=Create
+                              CreateMenu_TabBarItemImpl.CreateMenuTabBarItemView {{0, 0}, {139, 76}} hid=0 a=1.0 id=TabBar.Item.Create lbl=Create
+                                UIView {{49.5, 18}, {40, 40}} hid=0 a=0.0 id= lbl=
+                                UIStackView {{54, 17}, {31, 42}} hid=0 a=1.0 id= lbl=
+          LimitedExperienceIndicator_MessageBarRuntime.LimitedExperienceIndicatorBar {{0, 810}, {1080, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar lbl=
+            UIView {{8, 4}, {1064, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar.BackgroundContainer lbl=
+              SPTEncoreLabel {{8, -4}, {1048, 0}} hid=0 a=0.0 id=LimitedExperienceIndicatorBar.Label lbl=
+                UILabel {{0, 0}, {1048, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar.Label-internal lbl=
+              SPTEncoreLabel {{8, -4}, {1048, 0}} hid=0 a=0.0 id=LimitedExperienceIndicatorBar.HighlightedLabel lbl=
+                UILabel {{0, 0}, {1048, 0}} hid=0 a=1.0 id=LimitedExperienceIndicatorBar.HighlightedLabel-internal lbl=
+          UIView {{0, 0}, {1080, 0}} hid=0 a=1.0 id=SPTBannerViewController lbl=
+          _TtC22NowPlaying_BarPageImplP33_CCC0D2EEA6D4725EECD8965E8C38C86D20TouchPassthroughView {{707.5, 718}, {372.5, 92}} hid=0 a=1.0 id= lbl=
+            _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7921SecondaryBarStackView {{0, 0}, {372.5, 0}} hid=0 a=1.0 id=now-playing-bar-secondary-bar lbl=
+              NowPlaying_BarImpl.BarCardPresentationSurface {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                UIView {{-48, 0}, {48, 32}} hid=1 a=1.0 id= lbl=
+                  _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7924SecondaryBarExpandButton {{11.199999999999999, 7.1999999999999993}, {25.599999999999998, 25.599999999999998}} hid=0 a=0.0 id= lbl=Expand
+                    _TtCCE16Encore_ButtonKitO16EncoreFoundation6Encore6Button8Tertiary {{0, 0}, {32, 32}} hid=0 a=1.0 id=Encore.Button.Tertiary lbl=
+                      UIView {{0, 0}, {32, 32}} hid=0 a=1.0 id= lbl=
+                        _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{8, 8}, {16, 16}} hid=0 a=1.0 id=Encore.StackView lbl=
+                          _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore9StackView {{0, 0}, {16, 16}} hid=0 a=1.0 id=Encore.StackView lbl=
+                            SPTEncoreIconView {{0, 0}, {16, 16}} hid=0 a=1.0 id=Encore.IconView lbl=
+                _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7922SecondaryBarFilletView {{-52, 0}, {4, 4}} hid=1 a=1.0 id= lbl=
+                UIView {{0, 0}, {0, 0}} hid=0 a=0.0 id= lbl=
+                _TtC18NowPlaying_BarImplP33_FD5168CCA3A05C86ADA7A092647B3A7923NowPlayingBarShadowView {{0, 0}, {0, 56}} hid=0 a=0.0 id= lbl=
+            _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 0}, {372.5, 76}} hid=0 a=1.0 id= lbl=
+              UIView {{0, 0}, {372.5, 76}} hid=0 a=1.0 id= lbl=
+                UIView {{8, 0}, {356.5, 76}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {356.5, 8}} hid=0 a=1.0 id= lbl=
+                    NowPlaying_BarImpl.NowPlayingBarTopStack {{0, 0}, {356.5, 8}} hid=0 a=1.0 id= lbl=
+                      UIStackView {{0, 8}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                        UIStackView {{0, 0}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                        UIView {{0, 0}, {356.5, 0}} hid=1 a=0.0 id= lbl=
+                  UIView {{0, 0}, {356.5, 76}} hid=0 a=1.0 id= lbl=
+                  UIView {{-4, -4}, {364.5, 84}} hid=0 a=0.0 id= lbl=
+                  NowPlaying_BarImpl.BarCardPresentationSurface {{0, 0}, {356.5, 76}} hid=0 a=1.0 id=SPTNowPlayingBar lbl=
+                    UIView {{0, 0}, {356.5, 76}} hid=0 a=1.0 id=now-playing-bar-content lbl=
+                      UIView {{0, 0}, {356.5, 76}} hid=0 a=1.0 id= lbl=
+                      UIView {{8, 8}, {60, 60}} hid=0 a=1.0 id= lbl=
+                        UIView {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI21ImageDataElementInputP_P__ {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                            _TtC22NowPlaying_ElementsKitP33_1D6A1393FEB35D7207F503DA17E7748E14ImageViewProxy {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                              _TtCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView {{0, 0}, {60, 60}} hid=0 a=1.0 id=Encore.ImageView lbl=
+                                UIImageView {{0, 0}, {60, 60}} hid=0 a=1.0 id= lbl=
+                                _TtCCE15Encore_MediaKitO16EncoreFoundation6Encore9ImageView15PlaceholderView {{0, 0}, {60, 60}} hid=0 a=0.0 id= lbl=
+                      UIStackView {{68, 16}, {280.5, 44}} hid=0 a=1.0 id= lbl=
+                        _TtC18NowPlaying_BarImplP33_2E508C758FF86D5E28387E0C8CBB9C6B20InformationContainer {{0, 0}, {144.5, 44}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {144.5, 44}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {144.5, 44}} hid=0 a=1.0 id= lbl=
+                              NowPlaying_BarImpl.InformationCollectionView {{0, 0}, {144.5, 44}} hid=0 a=1.0 id= lbl=
+                                NowPlaying_BarImpl.InformationCellV2 {{0, 0}, {144.5, 44}} hid=1 a=1.0 id=now-playing-bar-page lbl=Sinking Town - English Version, Chiyo
+                                NowPlaying_BarImpl.InformationCellV2 {{144.5, 0}, {144.5, 44}} hid=0 a=1.0 id=now-playing-bar-page lbl=Just Monika: A Doki Doki Literature Club Song, Random Encounters, Katie Herbert, OR3O, Adriana Figueroa
+                                _UIScrollViewScrollIndicator {{283, 3}, {3, 38}} hid=0 a=0.0 id= lbl=
+                          UIView {{4, 22}, {140.5, 22}} hid=0 a=1.0 id=now-plaging-bar-connect-content lbl=
+                            LegacyUI_ECMCoreKit.AutoLayoutStackView {{0, 0}, {140.5, 22}} hid=1 a=1.0 id=Components.UI.ContentInformationUnitNowPlayingBar lbl=
+                              UIView {{0, 10}, {140.5, 2}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {38, 12}} hid=1 a=1.0 id= lbl=
+                                UIView {{0, 0}, {140.5, 2}} hid=0 a=1.0 id= lbl=
+                        UIStackView {{148.5, 0}, {132, 44}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {0, 44}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {0, 44}} hid=1 a=1.0 id= lbl=
+                            UIView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                              Connect_EntryPointsImpl.ConnectStateView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {0, 44}} hid=0 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Connect to a device
+                            Connect_EntryPointsImpl.ConnectButtonView {{0, 0}, {44, 44}} hid=0 a=1.0 id=Components.ConnectButtonOutputSwitcher lbl=Connect to a device
+                              UIView {{0, 0}, {44, 44}} hid=0 a=0.0 id= lbl=
+                              UIButton {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Connect to a device
+                                UIImageView {{10, 10}, {24, 24}} hid=0 a=1.0 id= lbl=
+                              UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{88, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                              UIView {{0, 0}, {44, 44}} hid=0 a=1.0 id= lbl=
+                                EncoreConsumerMobile_BaseKit.PlayButtonView {{0, 0}, {44, 44}} hid=0 a=1.0 id=SPTNowPlayingPlayButton lbl=Play
+                          _TtGC13Element_UIKit11ElementViewT_P_P__ {{44, 0}, {44, 44}} hid=0 a=1.0 id= lbl=Added to playlist
+                            UIButton {{0, 0}, {44, 44}} hid=0 a=1.0 id=Components.UI.AddToButton lbl=Added to playlist
+                              _TtGC16Encore_MotionKit25StateMicroInteractionViewO28EncoreConsumerMobile_BaseKit16AddToButtonState_ {{-6, -6}, {56, 56}} hid=0 a=1.0 id= lbl=
+                                Lottie.LottieAnimationView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                              UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                      UIView {{8, 74}, {340.5, 2}} hid=0 a=1.0 id=now-playing-bar-duration lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {340.5, 2}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {340.5, 2}} hid=0 a=1.0 id=Components.UI.ProgressBarUnitNowPlaying lbl=
+                            _TtCO17NowPlaying_ECMKit11ProgressBar6Slider {{-2, 0}, {344.5, 2}} hid=0 a=1.0 id=SPTNowPlayingSliderV2 lbl=Track position
+                              _UISlideriOSVisualElement {{0, 0}, {344.5, 2}} hid=0 a=1.0 id= lbl=
+                                UIView {{190.64436260022615, 0}, {150.85563739977385, 2}} hid=0 a=1.0 id= lbl=
+                                UIView {{3, 0}, {187.64436260022615, 2}} hid=0 a=1.0 id= lbl=
+                                UISliderImageView {{190.64436260022615, 1}, {0, 0}} hid=0 a=1.0 id= lbl=
+                              NowPlaying_ECMKit.SliderBufferingAnimationView {{190.64436260022615, 0}, {153.85563739977385, 2}} hid=1 a=1.0 id= lbl=
+                                UIView {{0, 0}, {0, 2}} hid=0 a=1.0 id= lbl=
+          UIView {{1080, 0}, {0, 810}} hid=0 a=1.0 id= lbl=
+          NowPlaying_ViewPageImpl.ClippingView {{715.5, 28}, {356.5, 766}} hid=1 a=1.0 id= lbl=
+            _TtCE14Encore_CoreKitO16EncoreFoundation6Encore14LayoutOnlyView {{0, 782}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+              UIView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id=SPTNowPlayingViewContainerViewController lbl=
+                _TtGC13Element_UIKit11ElementViewVV19NowPlaying_ViewImpl26NowPlayingContainerElement5PropsS3_Os5Never_ {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                    UIView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                      UIView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                        UICollectionView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id=scrolling_npv_collection_view_accessibility_identifier lbl=
+                          Element_List.SupplementaryItemView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierVS1_P10$10bf5cb3c19SimpleUIViewElement_ {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                              _TtGC13Element_UIKit11ElementViewT_T_Os5Never_ {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                          Element_List.CollectionViewCell {{16, 732.5}, {324.5, 340.5}} hid=0 a=1.0 id= lbl=
+                            _TtGC13Element_UIKit18ElementContentViewV12Element_List14ItemIdentifierGCS_14AnyBaseElementO20NowPlaying_ScrollAPI20NowPlayingScrollDataOS_6NoData__ {{0, 0}, {324.5, 340.5}} hid=0 a=1.0 id= lbl=
+                              _TtGC13Element_UIKit11ElementViewO20NowPlaying_ScrollAPI20NowPlayingScrollDataP_P__ {{0, 0}, {324.5, 340.5}} hid=0 a=1.0 id= lbl=
+                                Lyrics_CardElementImpl.CardView {{0, 0}, {324.5, 340.5}} hid=0 a=1.0 id=lyrics-card-view lbl=
+                          UIView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                            UIStackView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                              NowPlaying_ScrollImpl.NPVGradientView {{0, 0}, {356.5, 782}} hid=0 a=1.0 id= lbl=
+                              UIView {{0, 782}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                                NowPlaying_ScrollImpl.NPVGradientView {{0, 0}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                                NowPlaying_ScrollImpl.NPVGradientView {{0, 0}, {356.5, 0}} hid=0 a=0.0 id= lbl=
+                              UIView {{0, 782}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                          _UIScrollViewScrollIndicator {{-39, 776}, {36, 3}} hid=0 a=0.0 id= lbl=
+                            UIView {{0, 0}, {36, 3}} hid=0 a=1.0 id= lbl=
+                        UIView {{8, 734}, {340.5, 48}} hid=0 a=1.0 id= lbl=
+                _TtCE19Encore_StackViewKitO16EncoreFoundation6Encore15PassthroughView {{0, 0}, {356.5, 66}} hid=0 a=1.0 id=now-playing-sticky-header lbl=
+                  UIStackView {{0, 0}, {356.5, 0}} hid=1 a=1.0 id= lbl=
+                    UIView {{0, 0}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+                  UIStackView {{0, 0}, {356.5, 66}} hid=1 a=1.0 id= lbl=
+                    UIView {{0, 0}, {356.5, 64}} hid=0 a=1.0 id= lbl=
+                      UIView {{0, 0}, {356.5, 64}} hid=0 a=1.0 id= lbl=
+                      UIStackView {{16, 8}, {332.5, 52}} hid=0 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewV22NowPlaying_ElementsAPI17VideoElementPropsP_P__ {{-99.5, -2}, {99.5, 56}} hid=1 a=1.0 id= lbl=
+                          SPTVideoSurfaceImpl {{0, 0}, {99.5, 56}} hid=1 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 0}, {220.5, 52}} hid=0 a=1.0 id= lbl=
+                          UIStackView {{0, 0}, {220.5, 52}} hid=0 a=1.0 id= lbl=
+                            UIStackView {{0, 0}, {220.5, 52}} hid=0 a=1.0 id=ScrollStickyHeader.ContentView lbl=
+                              _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 0}, {220.5, 19.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Just Monika: A Doki Doki Literature Club Song
+                                UILabel {{0, 0}, {290, 19.5}} hid=0 a=1.0 id= lbl=Just Monika: A Doki Doki Literature Club Song
+                              _TtCE14Encore_TextKitO16EncoreFoundation6Encore12MarqueeLabel {{0, 23.5}, {220.5, 16.5}} hid=0 a=1.0 id=Encore.MarqueeLabel lbl=Random Encounters, Katie Herbert, OR3O, Adriana Figueroa
+                                UILabel {{0, 0}, {324.5, 16.5}} hid=0 a=1.0 id= lbl=Random Encounters, Katie Herbert, OR3O, Adriana Figueroa
+                              UIView {{0, 44}, {220.5, 8}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 52}, {4, 12}} hid=1 a=1.0 id= lbl=
+                              Connect_EntryPointsImpl.ConnectStateView {{-4, 4}, {8, 0}} hid=0 a=1.0 id= lbl=
+                                UIView {{0, 0}, {8, 0}} hid=0 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{228.5, 2}, {48, 48}} hid=0 a=1.0 id= lbl=Added to playlist
+                          UIButton {{0, 0}, {48, 48}} hid=0 a=1.0 id=Components.UI.AddToButton lbl=Added to playlist
+                            _TtGC16Encore_MotionKit25StateMicroInteractionViewO28EncoreConsumerMobile_BaseKit16AddToButtonState_ {{-4, -4}, {56, 56}} hid=0 a=1.0 id= lbl=
+                              Lottie.LottieAnimationView {{0, 0}, {56, 56}} hid=0 a=1.0 id= lbl=
+                            UIButtonLabel {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                        _TtGC13Element_UIKit11ElementViewT_P_P__ {{284.5, 2}, {48, 48}} hid=0 a=1.0 id= lbl=
+                          UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                            UIView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                              EncoreConsumerMobile_BaseKit.PlayButtonView {{0, 0}, {48, 48}} hid=0 a=1.0 id=SPTNowPlayingPlayButton lbl=Play
+                                EncoreConsumerMobile_BaseKit.MixedPlayButtonDecorationView {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=
+                                _TtC28EncoreConsumerMobile_BaseKitP33_BBC54DE3D84AB371D20602D20A59917015CondensedButton {{0, 0}, {48, 48}} hid=0 a=1.0 id= lbl=Play
+                                UIView {{0, 0}, {0, 0}} hid=1 a=1.0 id= lbl=
+                    _TtGC13Element_UIKit11ElementViewT_P_P__ {{0, 64}, {356.5, 2}} hid=0 a=1.0 id= lbl=
+                      UIView {{0, 0}, {356.5, 2}} hid=0 a=1.0 id=Components.UI.ProgressBarUnitNowPlaying lbl=
+                        _TtCO17NowPlaying_ECMKit11ProgressBar6Slider {{-2, 0}, {360.5, 2}} hid=0 a=1.0 id=SPTNowPlayingSliderV2 lbl=Track position
+                          _UISlideriOSVisualElement {{0, 0}, {360.5, 2}} hid=0 a=1.0 id= lbl=
+                            UIView {{199.51095902292354, 0}, {157.98904097707648, 2}} hid=0 a=1.0 id= lbl=
+                              UIImageView {{-196.51095902292354, 0}, {354.5, 2}} hid=0 a=1.0 id= lbl=
+                            UIView {{3, 0}, {196.51095902292352, 2}} hid=0 a=1.0 id= lbl=
+                              UIImageView {{0, 0}, {354.5, 2}} hid=0 a=1.0 id= lbl=
+                            UISliderImageView {{199.51095902292352, 1}, {0, 0}} hid=0 a=1.0 id= lbl=
+                          NowPlaying_ECMKit.SliderBufferingAnimationView {{199.51095902292354, 0}, {160.98904097707648, 2}} hid=1 a=1.0 id= lbl=
+                            UIView {{0, 0}, {0, 2}} hid=0 a=1.0 id= lbl=
+                  UIView {{0, 0}, {356.5, 0}} hid=0 a=0.0 id= lbl=
+                    UIView {{0, 0}, {356.5, 0}} hid=0 a=1.0 id= lbl=
+  SPTSnackbarAnimationView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+  UIView {{0, 0}, {1080, 810}} hid=0 a=1.0 id=MainWindowAnimationView lbl=
+
+=== WINDOW UITextEffectsWindow {{0, 0}, {1080, 810}} level=10 key=0
+VC UIInputWindowController view={{0, 0}, {1080, 810}}
+  VC UIEditingOverlayViewController view={{0, 0}, {1080, 810}}
+UITextEffectsWindow {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+  UIInputSetContainerView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+    UIInputSetHostView {{0, 810}, {1080, 0}} hid=0 a=1.0 id= lbl=
+    UIEditingOverlayGestureView {{0, 0}, {1080, 810}} hid=0 a=1.0 id= lbl=
+      PKPencilSqueezeContainerViewOverlay {{0, 0}, {1080, 810}} hid=1 a=1.0 id= lbl=
+      PKTContainerView {{0, 0}, {1080, 810}} hid=1 a=1.0 id= lbl=

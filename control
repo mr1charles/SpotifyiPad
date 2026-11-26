@@ -1,0 +1,9 @@
+Package: com.mr1charles.spotifyipad
+Name: SpotifyiPad
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: iPad sidebar for the Spotify app (modifies the installed Spotify, not a separate client)
+Maintainer: mr1charles
+Author: mr1charles
+Section: Tweaks
+Depends: mobilesubstrate
